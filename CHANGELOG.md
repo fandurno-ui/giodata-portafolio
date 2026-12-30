@@ -99,3 +99,9 @@
 
 ## 0.24 — corrección de recorte en A01
 - Tarjetas de contexto y planificación con filas de cuadrícula explícitas: título y alcance tienen altura intrínseca, el gráfico ocupa únicamente el espacio restante. SVG sin deformación ni desbordamiento; histórico mensual aprovecha mejor el ancho. En pantallas de menor altura se permite desplazamiento de página antes de recortar controles. Se mantienen datos, escenarios, umbrales y distribución aprobada.
+
+## 0.25 — filtros reversibles y escenarios dinámicos
+- Mensual: título, alcance y referencias en una fila; elimina nota inferior; dimensiones SVG adaptadas al espacio disponible, conserva meses parciales en tooltip. Selección del mismo mes/día, central, unidad o estado deselecciona; limpiar filtros vuelve al total y conserva fecha y escenario. Botón también en paneles analíticos compartidos y A10. Cambiar escenario vuelve al dato diario; histórico no se reescribe.
+- Escenarios: demanda diaria constante; despacho simulado distribuido según disponibilidad y perfil de escenario. Plan de 7 días con ventana de despacho, disponibilidad, preventivos, stock y reposición estimada; sin traslado ficticio de capacidad entre centrales. Déficit rojo si alguna operación no cubre demanda. Flota móvil sin logística de combustible detallada. Modelo ilustrativo, no telemetría ni plan real.
+
+- Al comparar escenarios se mantiene la fecha futura seleccionada; el resumen mensual seleccionado se vuelve a la vista diaria. El detalle de planificación identifica capacidad y causa limitante.
