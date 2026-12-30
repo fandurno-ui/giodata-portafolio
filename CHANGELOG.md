@@ -51,3 +51,6 @@
 ## 0.11 — composición vertical del COA
 - Mapa a la izquierda, demanda/entrega, planificación y alarmas apiladas a la derecha. Cuatro KPIs superiores y detalle bajo demanda conservados.
 - Encuadre de Argentina completa y botón Zona operativa; SVG ajustado al ancho y alto reales sin deformar la cartografía. Etiquetas de fechas completas y mayor área para alarmas.
+
+## 0.12 — KPIs laterales
+- Cuatro indicadores en cuadrícula 2 × 2, arriba de demanda y entrega en la columna derecha. Mapa ocupa la altura completa bajo el encabezado. Se conservan capas, filtros y detalle bajo demanda; sin cambios en datos o cálculos.
