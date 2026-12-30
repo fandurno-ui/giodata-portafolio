@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.5 — 29/12/2026
+- Incorporación del layout ejecutivo de energía (Aggreko) y navegación desde la portada.
+- Indicadores, tendencias mensuales y diarias, demanda frente a entrega, combustible, alertas y proyección de 3/6 meses con datos simulados.
+- Tarifa variable 3 USD/MWh; disponibilidad objetivo 98%, umbral crítico provisional 95%; combustible de referencia 250 L/MWh.
+
 ## 0.4 — 29/12/2026
 - Portada de escritorio ajustada a la altura útil del navegador, conservando las tarjetas verticales y el pie visible.
 - Fondo de 1920 × 1080 píxeles, reescalado desde el recurso aprobado, con degradado y sin icono duplicado.
