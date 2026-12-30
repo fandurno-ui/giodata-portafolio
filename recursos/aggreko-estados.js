@@ -1,5 +1,5 @@
 (function install(win){
- const names=["Perfecto","Normal","Caos 1","Caos 2"],colors=["#258461","#647d8a","#b77920","#ba484c"],keys=["perfect","normal","chaos1","chaos2"];
+ const names=["Óptimo","Normal","En riesgo","Crítico"],colors=["#17834b","#69a97a","#e1a51c","#d33d43"],keys=["perfect","normal","chaos1","chaos2"];
  const state=i=>({level:i,label:names[i],color:colors[i],key:keys[i]});
  const high=(n,a,b,c)=>!Number.isFinite(n)?null:state(n>=a?0:n>=b?1:n>=c?2:3);
  const low=(n,a,b,c)=>!Number.isFinite(n)?null:state(n<=a?0:n<=b?1:n<=c?2:3);

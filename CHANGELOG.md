@@ -82,3 +82,7 @@
 
 ## 0.20 — rutas explícitas y versionadas
 - La portada entra a cada tablero por index.html?v=0.20; los enlaces de retorno apuntan a ../../index.html?v=0.20. Evita reutilizar las rutas antiguas sin versión que seguían en caché. Las tarjetas continúan apuntando a la presentación, nunca al tablero. Sin cambios en el diseño ni cálculos.
+
+## 0.21 — navegación e identidad unificadas
+- Botones Anterior y Portafolio negros, códigos P00/A01–A10/B/C visibles; navegación superior única para Aggreko, sin menú lateral. A10 identifica el resumen histórico. Identidad blanco/gris/naranja/negro compartida; semáforo semántico independiente. Las demás empresas conservan su color y estructura, con navegación común.
+- Escenario y fecha operativa compartidos. En análisis mensual/anual se sustituye únicamente el día simulado con el mismo cálculo del COA; los demás días siguen históricos. No se propaga el inventario a los días siguientes. Seguridad y LATAM se mantienen independientes. Se conservan datos originales, rutas de presentación y versión anterior.
