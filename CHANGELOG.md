@@ -43,3 +43,7 @@
 - 400 equipos simulados, balances de centrales con 3 tanques externos de 50.000 L y 25 internos de 1.288 L; recepciones de 33.000 L y plazo de 8 h. Se recalculan recepciones/stock fijo, sin modificar generación ni consumo históricos.
 - Resumen anterior conservado en resumen-historico.html. Datos geográficos de referencia: Natural Earth (dominio público), versión simplificada de world.geo.json; coordenadas de instalaciones ficticias.
 - Flota móvil sin detalle de abastecimiento. Mantenimiento y planificación futura ilustrativos, no telemetría.
+
+## 0.10 — rediseño COA
+- Fondo blanco, mapa a todo el ancho, límites de 24 jurisdicciones, resumen al pasar el cursor y detalle bajo demanda. Selección, zoom, capas y cálculos existentes conservados.
+- Geometría simplificada para visualización: SimpleMaps, archivo https://github.com/amaprieto/ar-geojson/blob/main/provincias%20(2).geojson. No es cartografía catastral.
