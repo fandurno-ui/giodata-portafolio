@@ -32,3 +32,8 @@
 
 ## 0.1
 - Configuración inicial del sitio.
+
+## 0.8 — piloto Aggreko
+- Identidad minimalista de energía: tarjetas claras, verdes suaves, gráficos más ligeros, estados discretos.
+- Cuatro niveles de alarma calculados y vista de escenarios de prueba en A01, sin modificar la base histórica. Los módulos A02–A09 califican controles disponibles; facturación sin conciliación no se clasifica artificialmente.
+- Autopartes y GyF conservan su diseño 0.7.
