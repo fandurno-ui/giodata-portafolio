@@ -79,3 +79,6 @@
 
 ## 0.19 — reapertura de presentación al regresar
 - Las tarjetas apuntan a la presentación del proyecto, no al tablero. Solo el botón Ingresar navega al tablero; enlaces de retorno usan la portada versionada. El diálogo se reinicia al salir y volver (incluida restauración del historial del navegador). La portada mantiene el diseño 0.18; sin modificaciones en cálculos o datos.
+
+## 0.20 — rutas explícitas y versionadas
+- La portada entra a cada tablero por index.html?v=0.20; los enlaces de retorno apuntan a ../../index.html?v=0.20. Evita reutilizar las rutas antiguas sin versión que seguían en caché. Las tarjetas continúan apuntando a la presentación, nunca al tablero. Sin cambios en el diseño ni cálculos.
