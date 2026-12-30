@@ -36,18 +36,20 @@
    })}
   })
  }
+ const profiles={perfect:[0],normal:[0,1,1,0,1],chaos1:[0,1,2,1,2],chaos2:[3,2,1,3,2,3]};
+ const monthlyPressure=[-.8,.45,-.25,.85,-.6,.15,1,-.35,.6,-1,.3,0];
+ function dispatchTarget(d,i,mode,mw,demand){const profile=profiles[mode];if(!profile)return null;const tier=profile[(i+Math.floor(d/7))%profile.length],av=[100,97.8,94.7,87.5][tier],variation=rnd(d+11,i+31),month=new Date(D0+d*DAY).getUTCMonth(),pressure=monthlyPressure[month],ratio=mode==="perfect"?1:mode==="normal"?.990+.008*variation+.006*pressure:mode==="chaos1"?([.995,.973,.937,.90][tier]+.005*(variation-.5)+.017*pressure):([.99,.969,.915,.858][tier]+.012*(variation-.5)+.029*pressure),requested=Math.round(demand*100),missing=Math.round(mw*(100-av)*100)/100,physical=mode==="normal"?mw*2400:Math.floor((mw*100-missing)*24+1e-6);return {tier,av,requested,target:Math.min(requested,physical,Math.round(requested*clamp(ratio,0,1)))}}
  function scenario(rows,d,mode){
   if(mode==="historical")return rows;
-  const profiles={perfect:[0],normal:[0,1,1,0,1],chaos1:[0,1,2,1,2],chaos2:[3,2,1,3,2,3]};
   const profile=profiles[mode];if(!profile)return rows;
   return rows.map((base,i)=>{
-   const tier=profile[(i+Math.floor(d/7))%profile.length],av=[100,97.8,94.7,87.5][tier],normalRisk=mode==="normal"&&base.business==="fixed"?((i-Math.floor(d/7)%12+12)%12):-1,rate=normalRisk===1?264:[250,257,264,276][tier],units=base.units.map(u=>({...u}));
+   const dispatch=dispatchTarget(d,i,mode,base.mw,base.demand),{tier,av}=dispatch,normalRisk=mode==="normal"&&base.business==="fixed"?((i-Math.floor(d/7)%12+12)%12):-1,rate=normalRisk===1?264:[250,257,264,276][tier],units=base.units.map(u=>({...u}));
    const demandParts=units.map(u=>Math.round(u.demand*100));let correction=Math.round(base.demand*100)-sum(demandParts);for(let j=0;correction!==0&&j<units.length;j++){const change=correction>0?Math.min(correction,2400-demandParts[j]):-Math.min(-correction,demandParts[j]);demandParts[j]+=change;correction-=change;}
    for(let j=0;j<units.length;j++){const u=units[j];u.avail=100;u.demand=demandParts[j]/100;u.service=null;u.remaining=0;u.fault=false;u.restriction=false}
    let missing=Math.round(units.length*(100-av)*100)/100;
    const outageOrder=units.slice().sort((a,b)=>(tier===1?a.demand-b.demand:b.demand-a.demand)||rnd(d+i,a.j)-rnd(d+i,b.j));
    for(const u of outageOrder){if(missing<=1e-8)break;const spare=mode==="normal"?Math.max(0,100-Math.ceil(u.demand/.24*100)/100):100,lost=Math.min(spare,missing);if(lost<=1e-8)continue;u.avail=100-lost;missing-=lost;if(tier===1){u.service=lost*.24}else if(lost>=100){u.fault=true}else{u.restriction=true}}
-   const requested=Math.round(base.demand*100),caps=units.map(u=>Math.floor((u.avail*.24+1e-8)*100)),variation=rnd(d+11,i+31),ratio=mode==="perfect"?1:mode==="normal"?.990+.008*variation:mode==="chaos1"?([.995,.973,.937,.90][tier]+.005*(variation-.5)):([.99,.969,.915,.858][tier]+.012*(variation-.5)),target=Math.min(requested,sum(caps),Math.round(requested*ratio));
+   const requested=dispatch.requested,caps=units.map(u=>Math.floor((u.avail*.24+1e-8)*100)),target=Math.min(dispatch.target,sum(caps));
    const preferred=units.map((u,k)=>Math.min(demandParts[k],caps[k])),preferredTotal=sum(preferred);let delivered=preferredTotal>target?distribute(target,units,(_,k)=>preferred[k],(_,k)=>preferred[k]):preferred.slice();
    if(sum(delivered)<target){const extra=distribute(target-sum(delivered),units,(_,k)=>caps[k]-delivered[k],(_,k)=>Math.max(1,demandParts[k]-delivered[k]));delivered=delivered.map((v,k)=>v+extra[k])}
    let remaining=requested-target;const unmet=units.map((u,k)=>Math.max(0,demandParts[k]-delivered[k])),first=Math.min(remaining,sum(unmet)),requestedExtra=distribute(first,units,(_,k)=>unmet[k],(_,k)=>unmet[k]);remaining-=first;
@@ -80,6 +82,6 @@
   return {code:"standby",level:null,label:"En reserva",reason:"Disponible, sin demanda asignada durante el día."};
  }
 
- function monthlyGeneration(db,rows,d,ids){const year=Number(date(d).slice(0,4)),out=[];for(let k=0;k<12;k++){const start=index(year+"-"+String(k+1).padStart(2,"0")+"-01"),end=index(new Date(Date.UTC(year,k+1,1)).toISOString().slice(0,10))-1,last=Math.min(end,d,db.days-1);let energy=0,demand=0;if(start<=last){for(const s of rows.filter(x=>ids.has(x.id))){const raw=db.flat[s.id];for(let t=Math.max(0,start);t<=last;t++){if(t===d){energy+=s.energy;demand+=s.demand}else if(raw[t]){energy+=raw[t][2];demand+=raw[t][1]}}}}out.push({month:k,year,start,end,days:Math.max(0,last-start+1),partial:start<=last&&last<end,energy,demand})}return out}
- win.COA={C,date,index,sum,pct,state,low,worst,fuelState,fuelPlan,prepare,snapshot,scenario,operation,plan,monthlyGeneration,zones};
+ function monthlyGeneration(db,rows,d,ids){const year=Number(date(d).slice(0,4)),out=[];for(let k=0;k<12;k++){const start=index(year+"-"+String(k+1).padStart(2,"0")+"-01"),end=index(new Date(Date.UTC(year,k+1,1)).toISOString().slice(0,10))-1,last=Math.min(end,d,db.days-1);let energy=0,demand=0;if(start<=last){for(const s of rows.filter(x=>ids.has(x.id))){const raw=db.flat[s.id];for(let t=Math.max(0,start);t<=last;t++){if(t===d){energy+=s.energy;demand+=s.demand}else if(raw[t]){const mode=s.scenarioMode||"historical",i=db.sites.findIndex(x=>x.id===s.id);const sim=dispatchTarget(t,i,mode,s.mw,raw[t][1]);energy+=sim?sim.target/100:raw[t][2];demand+=raw[t][1]}}}}out.push({month:k,year,start,end,days:Math.max(0,last-start+1),partial:start<=last&&last<end,energy,demand})}return out}
+ win.COA={C,date,index,sum,pct,state,low,worst,fuelState,fuelPlan,prepare,snapshot,scenario,operation,plan,monthlyGeneration,dispatchTarget,zones};
 })(window);

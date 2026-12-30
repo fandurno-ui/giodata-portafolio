@@ -105,3 +105,7 @@
 - Escenarios: demanda diaria constante; despacho simulado distribuido según disponibilidad y perfil de escenario. Plan de 7 días con ventana de despacho, disponibilidad, preventivos, stock y reposición estimada; sin traslado ficticio de capacidad entre centrales. Déficit rojo si alguna operación no cubre demanda. Flota móvil sin logística de combustible detallada. Modelo ilustrativo, no telemetría ni plan real.
 
 - Al comparar escenarios se mantiene la fecha futura seleccionada; el resumen mensual seleccionado se vuelve a la vista diaria. El detalle de planificación identifica capacidad y causa limitante.
+
+## 0.26 — escenarios en generación mensual A01
+- La generación mensual y su indicador circular recalculan todos los días del período hasta el cierre seleccionado con el mismo objetivo de despacho diario que utiliza el escenario operativo. Presión mensual determinista y variación diaria; demanda original intacta. El mes seleccionado permanece al cambiar de escenario. Los rótulos identifican escenario o histórico. No se simulan meses futuros como generación realizada.
+- Los módulos analíticos conservan la superposición de un día ya documentada; no se extrapolan balances de combustible o mantenimiento a una trayectoria mensual no validada. El histórico original queda intacto.

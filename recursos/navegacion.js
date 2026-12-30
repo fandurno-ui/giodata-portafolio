@@ -1,4 +1,4 @@
-(()=>{"use strict";const V="0.25",KEY="portfolio-nav-v21",S="portfolio-energy-scenario-v21",valid=["historical","perfect","normal","chaos1","chaos2"],home="../../index.html?v="+V;
+(()=>{"use strict";const V="0.26",KEY="portfolio-nav-v21",S="portfolio-energy-scenario-v21",valid=["historical","perfect","normal","chaos1","chaos2"],home="../../index.html?v="+V;
 function read(k,def){try{return JSON.parse(sessionStorage.getItem(k)||"null")??def}catch(e){return def}}function write(k,v){try{sessionStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function context(){const q=new URLSearchParams(location.search),s=read(S,{mode:"historical",date:"2026-12-30"}),mode=q.get("operationScenario")||s.mode,date=q.get("date")||s.date;return {mode:valid.includes(mode)?mode:"historical",date:/^202[56]-\d\d-\d\d$/.test(date)?date:"2026-12-30"}}
 function setContext(mode,date){const s={mode:valid.includes(mode)?mode:"historical",date};write(S,s);return s}
