@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 0.7 — 30/12/2026
+- 26 pantallas: A01–A09 Energía, B01–B08 Autopartes y C01–C09 GyF Technology. Nuevos módulos con cuatro KPIs y cuatro gráficos.
+- Navegación desde las tres tarjetas, filtros persistentes por sesión y parámetros energéticos configurables.
+- Histórico original de energía conservado. Datos comerciales reproducibles mediante reglas deterministas; datos adicionales energéticos sintéticos relacionados con el histórico.
+- Validación local de los modelos y de la representación de los 25 módulos nuevos en Chromium (1366×768 y ejemplos móviles); no equivale a verificación de la publicación externa.
+
 ## 0.6 — 30/12/2026
 - Negocios independientes: 12 centrales fijas de 25 MW (300 MW) y flota móvil de 100 MW; total 400 MW. Nombres provinciales y códigos estables, datos simulados fijos por día y operación.
 - Disponibilidad primero; todos los días en eje diario, meses sin año; proyección aditiva con histórico inalterado.

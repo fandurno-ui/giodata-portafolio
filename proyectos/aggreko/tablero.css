@@ -39,3 +39,5 @@
 @media(min-width:1050px) and (max-height:799px){.dashboard .detail-grid{height:190px}.dashboard .comparison{height:85px}.dashboard .kpi{min-height:82px}.dashboard .detail-panel .small-note{font-size:9px}.dashboard .dash{gap:7px}}
 @media(max-width:1049px){.dashboard .kpis,.dashboard .detail-grid{grid-template-columns:1fr 1fr}.dashboard .detail-panel:last-child{grid-column:auto}.dashboard .trend-grid{grid-template-columns:1fr}.dashboard .detail-panel{min-height:190px}.dashboard .efficiency-plot{min-height:100px}.dashboard .gauge{height:100px}}
 @media(max-width:620px){.dashboard .kpis,.dashboard .detail-grid{grid-template-columns:1fr}.dashboard .detail-panel{min-height:190px}.dashboard .daily-scroll .plot{min-width:560px}.dashboard .monthly-legend{font-size:9px}.dashboard .toolbar label{min-width:110px}}
+
+.dashboard #module-nav{max-width:190px}.dashboard .kpi[role="link"]:hover{border-color:#4AA37E}.dashboard .kpi[role="link"]:focus-visible{outline:2px solid #4AA37E;outline-offset:2px}@media(max-width:1050px){.dashboard #module-nav{max-width:160px}}
