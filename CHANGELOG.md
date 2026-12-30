@@ -54,3 +54,7 @@
 
 ## 0.12 — KPIs laterales
 - Cuatro indicadores en cuadrícula 2 × 2, arriba de demanda y entrega en la columna derecha. Mapa ocupa la altura completa bajo el encabezado. Se conservan capas, filtros y detalle bajo demanda; sin cambios en datos o cálculos.
+
+## 0.13 — corrección funcional del COA
+- Etiquetas de mapa con detección de colisiones; semáforo de verdes, amarillo y rojo. Capas con indicadores, explicación y marcadores propios. Planificación con fecha seleccionable, demanda vs capacidad estimada y margen. Logística separada de autonomía; resumen contextual y estado general.
+- Mantenimiento simulado distribuye indisponibilidad entre preventivos, admite servicios en etapas y mantiene generación y disponibilidad agregadas. Rojo de central: >=12% de equipos vencidos o atraso >=100 h; cada equipo vencido sigue rojo. Intervalos y severidad son supuestos de demostración.
