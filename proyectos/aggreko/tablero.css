@@ -3,3 +3,39 @@
 @media(min-width:1050px) and (max-height:799px){.dashboard .dash{gap:8px;padding-top:10px}.dashboard .back{margin-bottom:2px}.dashboard .panel{padding:8px 10px}.dashboard .kpi{min-height:88px}.dashboard .detail-grid{height:150px}.dashboard .rank{grid-template-columns:76px 1fr 55px}.dashboard .forecast-controls{padding:5px 9px}.dashboard .forecast-controls select,.dashboard .forecast-controls input{min-height:28px;padding:3px 6px}.dashboard .forecast-controls label{gap:1px}}
 @media(max-width:1049px){.dashboard .dash-header{align-items:flex-start;flex-wrap:wrap;gap:12px}.dashboard .kpis{grid-template-columns:1fr 1fr}.dashboard .trend-grid{grid-template-columns:1fr 1fr}.dashboard .chart-panel{height:200px}.dashboard .comparison{height:115px}.dashboard .detail-grid{grid-template-columns:1fr 1fr}.dashboard .detail-panel{min-height:155px}.dashboard .detail-panel:last-child{grid-column:1/-1}}
 @media(max-width:620px){.dashboard .dash{padding:12px;gap:10px}.dashboard .dash-header h1 span{display:block;margin-top:4px}.dashboard .toolbar{width:100%}.dashboard .toolbar label{flex:1;min-width:120px}.dashboard .toolbar .primary{width:100%}.dashboard .kpis,.dashboard .trend-grid,.dashboard .detail-grid{grid-template-columns:1fr}.dashboard .detail-panel:last-child{grid-column:auto}.dashboard .kpi-value{font-size:32px}.dashboard .power-pair strong{font-size:20px}.dashboard .power-pair .power-pct{font-size:30px}.dashboard .comparison .panel-head{flex-wrap:wrap}.dashboard .legend{width:100%;justify-content:space-between}.dashboard .comparison{height:125px}.dashboard .chart-panel{height:220px}.dashboard .season{margin-left:0}.dashboard .forecast-controls label{flex:1;min-width:130px}}
+/* 0.6: vista ejecutiva por negocio */
+.dashboard .kpis{grid-template-columns:1.4fr 1fr 1fr 1fr}
+.dashboard .detail-grid{grid-template-columns:1.05fr 1.2fr 1.05fr 1.15fr;height:auto;min-height:190px}
+.dashboard .detail-panel{overflow:visible;min-width:0}
+.dashboard .detail-panel .panel-head h2{font-size:clamp(11px,1vw,15px)}
+.dashboard .trend-grid{grid-template-columns:1.05fr 1.5fr}
+.dashboard .daily-scroll{display:flex;flex:1;min-height:0;overflow-x:auto}
+.dashboard .daily-scroll .plot{min-width:460px;width:100%;flex:1}
+.dashboard .monthly-legend{display:flex;gap:8px;align-items:center;font-size:9px;color:#596e64;margin-left:auto;white-space:nowrap}
+.dashboard .monthly-legend span{display:flex;align-items:center;gap:3px}
+.dashboard .monthly-legend i{width:8px;height:8px;border-radius:2px;background:#4AA37E}
+.dashboard .monthly-legend span+span i{background:#8eb4c9}
+.dashboard .efficiency-summary{display:flex;justify-content:space-between;align-items:center;gap:4px;font-size:10px}
+.dashboard .efficiency-summary strong{font-size:20px;color:#276b50;line-height:1.1}
+.dashboard .efficiency-plot{min-height:65px;flex:1}
+.dashboard .gauge{height:84px;min-height:62px;position:relative;flex:1}
+.dashboard .gauge svg{overflow:hidden}
+.dashboard .receipt-values{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:3px}
+.dashboard .receipt-values div{display:grid;gap:1px;min-width:0}
+.dashboard .receipt-values div+div{text-align:right}
+.dashboard .receipt-values span{font-size:10px;color:#65766f}
+.dashboard .receipt-values strong{font-size:clamp(11px,1vw,15px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dashboard .ranking .rank-group{font-size:10px;font-weight:700;color:#597368;margin-top:2px}
+.dashboard .ranking .mobile-track i{background:#638cbf}
+.dashboard .rank{grid-template-columns:minmax(54px,100px) minmax(20px,1fr) 57px}
+.dashboard .ranking{gap:4px}
+.dashboard .alerts{gap:2px;overflow:auto;min-height:0}
+.dashboard .alert{font-size:10px;padding:4px 0}
+.dashboard .alert strong{font-size:10px}
+.dashboard .forecast-note{font-size:11px;color:#49665a;line-height:1.25;flex:1;min-width:180px}
+.dashboard .forecast-controls .season{margin-left:0}
+.dashboard .dash-footer{flex-shrink:0}
+@media(min-width:1050px) and (min-height:700px){.dashboard .detail-grid{height:clamp(190px,24vh,260px);flex:none}.dashboard .trend-grid{min-height:142px}.dashboard .dash{height:100svh;min-height:min-content}.dashboard .gauge{min-height:65px}.dashboard .detail-panel{overflow:hidden}}
+@media(min-width:1050px) and (max-height:799px){.dashboard .detail-grid{height:190px}.dashboard .comparison{height:85px}.dashboard .kpi{min-height:82px}.dashboard .detail-panel .small-note{font-size:9px}.dashboard .dash{gap:7px}}
+@media(max-width:1049px){.dashboard .kpis,.dashboard .detail-grid{grid-template-columns:1fr 1fr}.dashboard .detail-panel:last-child{grid-column:auto}.dashboard .trend-grid{grid-template-columns:1fr}.dashboard .detail-panel{min-height:190px}.dashboard .efficiency-plot{min-height:100px}.dashboard .gauge{height:100px}}
+@media(max-width:620px){.dashboard .kpis,.dashboard .detail-grid{grid-template-columns:1fr}.dashboard .detail-panel{min-height:190px}.dashboard .daily-scroll .plot{min-width:560px}.dashboard .monthly-legend{font-size:9px}.dashboard .toolbar label{min-width:110px}}

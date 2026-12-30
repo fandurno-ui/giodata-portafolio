@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.6 — 30/12/2026
+- Negocios independientes: 12 centrales fijas de 25 MW (300 MW) y flota móvil de 100 MW; total 400 MW. Nombres provinciales y códigos estables, datos simulados fijos por día y operación.
+- Disponibilidad primero; todos los días en eje diario, meses sin año; proyección aditiva con histórico inalterado.
+- Evolución de consumo específico, velocímetro de recepción de envíos cerrados y alertas por selección. Se mantiene el componente variable de USD 3/MWh.
+
 ## 0.5 — 29/12/2026
 - Incorporación del layout ejecutivo de energía (Aggreko) y navegación desde la portada.
 - Indicadores, tendencias mensuales y diarias, demanda frente a entrega, combustible, alertas y proyección de 3/6 meses con datos simulados.
