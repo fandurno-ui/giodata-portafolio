@@ -25,7 +25,7 @@
   const profile=profiles[mode];if(!profile)return rows;
   return rows.map((base,i)=>{
    const tier=profile[(i+Math.floor(d/7))%profile.length],av=[100,97.8,94.7,87.5][tier],ratio=[1,.985,.955,.85][tier],rate=[250,257,264,276][tier],units=base.units.map(u=>({...u}));
-   const demandParts=distribute(Math.round(base.demand*100),units,()=>2400,u=>Math.max(0.1,u.demand));
+   const demandParts=units.map(u=>Math.round(u.demand*100));let correction=Math.round(base.demand*100)-sum(demandParts);for(let j=0;correction!==0&&j<units.length;j++){const change=correction>0?Math.min(correction,2400-demandParts[j]):-Math.min(-correction,demandParts[j]);demandParts[j]+=change;correction-=change;}
    for(let j=0;j<units.length;j++){const u=units[j];u.avail=Math.round(av*100)/100;u.demand=demandParts[j]/100;u.energy=Math.floor((Math.min(u.demand*ratio,u.avail*.24)+1e-9)*100)/100;u.run=u.energy;u.hours=Math.max(0,u.hours-base.units[j].run+u.run);u.service=null;u.remaining=0;
     u.since=tier===0?Math.round(45+135*rnd(d+i,j+9)):tier===1?(j===0?270:Math.round(70+120*rnd(d+i,j+9))):tier===2?(j===0?315:Math.round(100+160*rnd(d+i,j+9))):(j<Math.ceil(units.length*.24)?Math.round(410+30*rnd(d+i,j)):Math.round(130+140*rnd(d+i,j+9)));
     u.next=Math.max(0,C.service-u.since);u.maintenanceState=state(C.service-u.since,100,50,.00001);u.generationState=u.demand?state(pct(u.energy,u.demand),99,97,94):0;

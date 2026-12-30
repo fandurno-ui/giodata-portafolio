@@ -66,3 +66,6 @@
 ## 0.15 — escenarios de empresa
 - Cuatro escenarios seleccionables en la franja superior del COA (Perfecto, Normal, Caos 1 y Caos 2) y retorno al histórico. Cambian disponibilidad, generación, consumo, mantenimiento, stock, tránsito y planificación, con demanda diaria de base conservada. No se escribe sobre el histórico.
 - Indicadores y mapa usan Óptimo, Normal, En riesgo y Crítico; los nombres Caos quedan reservados a las opciones de simulación. Escenarios limitados al COA, incluidas capas A02/A06.
+
+## 0.16 — diagnóstico de alertas
+- El mapa y los equipos usan el mismo indicador de cumplimiento, no simplemente si el generador encendió. Ficha de central con causa cuantificada, semáforo por equipo, entregado/solicitado, estado individual y equipos sin demanda en gris. Diagnósticos específicos por capa y detalle general ordenado por gravedad. Las simulaciones ya no asignan demanda artificial a equipos originalmente sin despacho. KPI global identificado. Histórico intacto.
