@@ -86,3 +86,8 @@
 ## 0.21 — navegación e identidad unificadas
 - Botones Anterior y Portafolio negros, códigos P00/A01–A10/B/C visibles; navegación superior única para Aggreko, sin menú lateral. A10 identifica el resumen histórico. Identidad blanco/gris/naranja/negro compartida; semáforo semántico independiente. Las demás empresas conservan su color y estructura, con navegación común.
 - Escenario y fecha operativa compartidos. En análisis mensual/anual se sustituye únicamente el día simulado con el mismo cálculo del COA; los demás días siguen históricos. No se propaga el inventario a los días siguientes. Seguridad y LATAM se mantienen independientes. Se conservan datos originales, rutas de presentación y versión anterior.
+
+## 0.22 — lectura visual del centro de control
+- Tanques con anillo de llenado y autonomía; fondo blanco, provincias gris claro; cisterna semirremolque sin elemento superior, marcador gris sin viajes; llave inglesa en mantenimiento.
+- Plan de generación combinado (demanda en barras, capacidad en línea, déficit rojo), totales y días con riesgo, fecha seleccionable y valores al pasar el mouse. Estado general con cuatro sectores iguales, números y líneas de idéntico color; selección destaca operaciones sin ocultar contexto.
+- Normal simula 2–3 alertas en centrales fijas (mantenimiento, consumo, combustible según fecha), sin introducir textos ficticios de alerta ni modificar histórico. Flota móvil no recibe alertas artificiales de combustible. Escenarios compartidos por módulos. Versionado de rutas 0.22.
