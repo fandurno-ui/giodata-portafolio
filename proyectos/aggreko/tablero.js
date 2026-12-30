@@ -2,13 +2,13 @@
 "use strict";
 const $=id=>doc.getElementById(id),fmt=(n,d=0)=>Number(n).toLocaleString("es-AR",{minimumFractionDigits:d,maximumFractionDigits:d}),months=["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],full=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"],sites=data.sites,history=data.history,tariff=3,cfg=window.AGG_CONFIG||{fuel:250,availability:98,critical:93,receipt:99.5},fuelRate=cfg.fuel,S=win.AggStates;
 const date=(y,m,d=1)=>new Date(Date.UTC(y,m,d)),days=(y,m)=>date(y,m+1,0).getUTCDate(),season=(m,h)=>m>=3&&m<=6?6:m>=7&&m<=9?12:h;
-let forecast=false;
+const fixedFuel=win.COA?win.COA.fuelPlan(data).bySite:{};let forecast=false;
 const opt=(el,v,t)=>{const o=doc.createElement("option");o.value=v;o.textContent=t;el.appendChild(o)};
 history.forEach(({y,m},i)=>opt($("month"),String(i),full[m]+" "+y));[2025,2026].forEach(y=>opt($("month"),"y"+y,"Año "+y));$("month").value="23";sites.filter(s=>s.business==="fixed").forEach(s=>opt($("site"),s.id,s.name));
 const fields=["demand","energy","avail","contracted","fuel","sent","received"];
 function sum(rows){const a=Object.fromEntries(fields.map(k=>[k,0]));rows.forEach(r=>fields.forEach(k=>a[k]+=r[k]));return a}
 function selectedSites(){const b=$("business").value,site=$("site").value;return sites.filter(s=>(b==="all"||s.business===b)&&(b!=="fixed"||site==="all"||s.id===site))}
-function aggregate(i,ss){const {y,m}=history[i],n=days(y,m),ds=Array.from({length:n},(_,j)=>sum(ss.map(s=>{const [a,d,e,f,t,r]=S.preview(data.records[s.id][i][j],s,cfg,$("alarm-preview").value);return {avail:a/100,contracted:s.mw,demand:d,energy:e,fuel:f,sent:t,received:r}})));const a=sum(ds);a.avail/=n;a.contracted/=n;return {...a,ds,n,y,m,label:months[m],longLabel:full[m]+" "+y}}
+function aggregate(i,ss){const {y,m}=history[i],n=days(y,m),ds=Array.from({length:n},(_,j)=>sum(ss.map(s=>{const original=data.records[s.id][i][j],day=win.COA?win.COA.index(date(y,m,j+1).toISOString().slice(0,10)):0,b=fixedFuel[s.id]?.[day],row=b?[original[0],original[1],original[2],original[3],b.sent,b.received]:original;const [a,d,e,f,t,r]=S.preview(row,s,cfg,$("alarm-preview").value);return {avail:a/100,contracted:s.mw,demand:d,energy:e,fuel:f,sent:t,received:r}})));const a=sum(ds);a.avail/=n;a.contracted/=n;return {...a,ds,n,y,m,label:months[m],longLabel:full[m]+" "+y}}
 function periodRows(){const v=$("month").value;if(v[0]==="y")return history.map((d,i)=>d.y===Number(v.slice(1))?i:-1).filter(i=>i>=0);return [Number(v)]}
 function combine(rows){const total=sum(rows);const n=rows.reduce((a,r)=>a+r.n,0);total.avail=rows.reduce((a,r)=>a+r.avail*r.n,0)/n;total.contracted=rows.reduce((a,r)=>a+r.contracted*r.n,0)/n;return total}
 function projected(y,m,ss,power,high,rates){let demand=0,energy=0;const n=days(y,m),h=season(m,high),cap=ss.reduce((a,s)=>a+s.mw,0);ss.forEach(s=>{const req=cap?power*s.mw/cap:0;demand+=req*h*n;energy+=Math.min(req,s.mw*rates[s.id])*h*n});return {y,m,label:months[m],longLabel:full[m]+" "+y,demand,energy,fuel:energy*fuelRate,projected:true,h}}

@@ -37,3 +37,9 @@
 - Identidad minimalista de energía: tarjetas claras, verdes suaves, gráficos más ligeros, estados discretos.
 - Cuatro niveles de alarma calculados y vista de escenarios de prueba en A01, sin modificar la base histórica. Los módulos A02–A09 califican controles disponibles; facturación sin conciliación no se clasifica artificialmente.
 - Autopartes y GyF conservan su diseño 0.7.
+
+## 0.9 — Centro de Control de Operaciones
+- A01 mapa geográfico diario de 12 centrales y 100 móviles de Buenos Aires con agrupación por zoom; capas de generación, combustible, consumo, planificación, mantenimiento, logística y alarmas.
+- 400 equipos simulados, balances de centrales con 3 tanques externos de 50.000 L y 25 internos de 1.288 L; recepciones de 33.000 L y plazo de 8 h. Se recalculan recepciones/stock fijo, sin modificar generación ni consumo históricos.
+- Resumen anterior conservado en resumen-historico.html. Datos geográficos de referencia: Natural Earth (dominio público), versión simplificada de world.geo.json; coordenadas de instalaciones ficticias.
+- Flota móvil sin detalle de abastecimiento. Mantenimiento y planificación futura ilustrativos, no telemetría.
