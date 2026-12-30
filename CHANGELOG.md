@@ -62,3 +62,7 @@
 ## 0.14 — identidad visual Aggreko (A01 COA)
 - Referencia visual aprobada: blanco y gris, textos oscuros, acentos naranja; bloque negro común para los tres filtros con etiquetas e iconos claros.
 - Cartografía gris y selección discreta; colores de estado originales conservados para identificar riesgos. Plan de generación aprovecha el ancho con escala y barras naranja/gris; rojo si demanda supera capacidad. Sin cambios en datos ni lógica operativa.
+
+## 0.15 — escenarios de empresa
+- Cuatro escenarios seleccionables en la franja superior del COA (Perfecto, Normal, Caos 1 y Caos 2) y retorno al histórico. Cambian disponibilidad, generación, consumo, mantenimiento, stock, tránsito y planificación, con demanda diaria de base conservada. No se escribe sobre el histórico.
+- Indicadores y mapa usan Óptimo, Normal, En riesgo y Crítico; los nombres Caos quedan reservados a las opciones de simulación. Escenarios limitados al COA, incluidas capas A02/A06.
