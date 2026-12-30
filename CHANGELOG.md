@@ -58,3 +58,7 @@
 ## 0.13 — corrección funcional del COA
 - Etiquetas de mapa con detección de colisiones; semáforo de verdes, amarillo y rojo. Capas con indicadores, explicación y marcadores propios. Planificación con fecha seleccionable, demanda vs capacidad estimada y margen. Logística separada de autonomía; resumen contextual y estado general.
 - Mantenimiento simulado distribuye indisponibilidad entre preventivos, admite servicios en etapas y mantiene generación y disponibilidad agregadas. Rojo de central: >=12% de equipos vencidos o atraso >=100 h; cada equipo vencido sigue rojo. Intervalos y severidad son supuestos de demostración.
+
+## 0.14 — identidad visual Aggreko (A01 COA)
+- Referencia visual aprobada: blanco y gris, textos oscuros, acentos naranja; bloque negro común para los tres filtros con etiquetas e iconos claros.
+- Cartografía gris y selección discreta; colores de estado originales conservados para identificar riesgos. Plan de generación aprovecha el ancho con escala y barras naranja/gris; rojo si demanda supera capacidad. Sin cambios en datos ni lógica operativa.
