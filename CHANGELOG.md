@@ -73,3 +73,6 @@
 ## 0.17 — estado operativo vs. cumplimiento de generación
 - El mapa fijo conserva el cumplimiento contractual por central; la capa de generación en los equipos muestra el estado físico diario. Verde si generó sin restricción registrada; rojo solo si una avería simulada impide generar; amarillo para intervención/restricción o falta de causa; gris para reserva disponible. Las otras capas mantienen sus propios indicadores.
 - Los escenarios distribuyen indisponibilidad entre equipos individuales (averías completas en escenarios de riesgo y mantenimiento planificado en normal), en vez de reducir uniformemente la carga de todos. El despacho diario asignado no se reoptimiza automáticamente; reservas no despachadas permanecen visibles. Histórico original intacto; no se atribuyen averías a históricos sin causa registrada. La carga instantánea no se infiere a partir de MWh diarios.
+
+## 0.18 — presentación de proyectos en portada
+- Panel lateral translúcido con objetivo, tres beneficios y enlace a cada tablero; cierre por botón, Escape o clic exterior. Se mantiene la portada original, los enlaces sin JavaScript y la navegación modificada con Ctrl/Cmd. Acento naranja para energía, verde de portafolio para autopartes y GyF. No se modifican los tableros ni sus datos.
