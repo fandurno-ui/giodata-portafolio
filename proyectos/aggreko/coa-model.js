@@ -24,12 +24,16 @@
   const profiles={perfect:[0],normal:[0,1,1,0,1],chaos1:[0,1,2,1,2],chaos2:[3,2,1,3,2,3]};
   const profile=profiles[mode];if(!profile)return rows;
   return rows.map((base,i)=>{
-   const tier=profile[(i+Math.floor(d/7))%profile.length],av=[100,97.8,94.7,87.5][tier],ratio=[1,.985,.955,.85][tier],rate=[250,257,264,276][tier],units=base.units.map(u=>({...u}));
+   const tier=profile[(i+Math.floor(d/7))%profile.length],av=[100,97.8,94.7,87.5][tier],rate=[250,257,264,276][tier],units=base.units.map(u=>({...u}));
    const demandParts=units.map(u=>Math.round(u.demand*100));let correction=Math.round(base.demand*100)-sum(demandParts);for(let j=0;correction!==0&&j<units.length;j++){const change=correction>0?Math.min(correction,2400-demandParts[j]):-Math.min(-correction,demandParts[j]);demandParts[j]+=change;correction-=change;}
-   for(let j=0;j<units.length;j++){const u=units[j];u.avail=Math.round(av*100)/100;u.demand=demandParts[j]/100;u.energy=Math.floor((Math.min(u.demand*ratio,u.avail*.24)+1e-9)*100)/100;u.run=u.energy;u.hours=Math.max(0,u.hours-base.units[j].run+u.run);u.service=null;u.remaining=0;
+   for(let j=0;j<units.length;j++){const u=units[j];u.avail=100;u.demand=demandParts[j]/100;u.service=null;u.remaining=0;u.fault=false;u.restriction=false}
+   let missing=Math.round(units.length*(100-av)*100)/100;
+   const outageOrder=units.slice().sort((a,b)=>(tier===1?a.demand-b.demand:b.demand-a.demand)||rnd(d+i,a.j)-rnd(d+i,b.j));
+   for(const u of outageOrder){if(missing<=1e-8)break;const lost=Math.min(100,missing);u.avail=100-lost;missing-=lost;if(tier===1){u.service=lost*.24}else if(lost>=100){u.fault=true}else{u.restriction=true}}
+   for(let j=0;j<units.length;j++){const u=units[j];u.energy=Math.floor((Math.min(u.demand,u.avail*.24)+1e-9)*100)/100;u.run=u.energy;u.hours=Math.max(0,u.hours-base.units[j].run+u.run);
     u.since=tier===0?Math.round(45+135*rnd(d+i,j+9)):tier===1?(j===0?270:Math.round(70+120*rnd(d+i,j+9))):tier===2?(j===0?315:Math.round(100+160*rnd(d+i,j+9))):(j<Math.ceil(units.length*.24)?Math.round(410+30*rnd(d+i,j)):Math.round(130+140*rnd(d+i,j+9)));
     u.next=Math.max(0,C.service-u.since);u.maintenanceState=state(C.service-u.since,100,50,.00001);u.generationState=u.demand?state(pct(u.energy,u.demand),99,97,94):0;
-    u.fuel=Math.round(u.energy*rate*(.997+.006*rnd(d+i,j+52)));u.specific=u.energy?u.fuel/u.energy:null;u.delta=u.specific==null?null:100*(u.specific/C.rate-1);u.efficiencyState=low(u.delta==null?null:Math.abs(u.delta),2,4,7);u.status=u.energy>0?"Generó":u.demand>0?"No cumplió":"Disponible";
+    u.fuel=Math.round(u.energy*rate*(.997+.006*rnd(d+i,j+52)));u.specific=u.energy?u.fuel/u.energy:null;u.delta=u.specific==null?null:100*(u.specific/C.rate-1);u.efficiencyState=low(u.delta==null?null:Math.abs(u.delta),2,4,7);u.status=u.fault?"Fuera de servicio por avería":u.energy>0?"Generó":u.service?"Mantenimiento":u.avail===0?"Indisponible":u.demand>0?"No cumplió":"Disponible";
    }
    const row={...base,units,scenarioTier:tier,avail:sum(units,u=>u.avail)/100,demand:sum(units,u=>u.demand),energy:sum(units,u=>u.energy),fuel:sum(units,u=>u.fuel)};row.specific=row.energy?row.fuel/row.energy:null;
    row.generationState=state(pct(row.energy,row.demand),99,97,94);row.availabilityState=state(pct(row.avail,row.mw),98,96,93);row.overdue=units.filter(u=>u.since>=C.service).length;row.maintenanceState=row.overdue>=Math.ceil(units.length*.12)||units.some(u=>u.since>=C.service+100)?3:row.overdue?2:units.some(u=>u.next<50)?1:0;row.efficiencyState=low(row.specific==null?null:Math.abs(100*(row.specific/C.rate-1)),2,4,7);
@@ -41,5 +45,17 @@
    row.overall=worst([row.generationState,row.availabilityState,row.maintenanceState,row.fuelState,row.logisticsState,row.business==="fixed"?row.efficiencyState:null]);return row;
   });
  }
- win.COA={C,date,index,sum,pct,state,low,worst,fuelState,fuelPlan,prepare,snapshot,scenario,plan,zones};
+ function operation(u){
+  if(u.fault&&u.energy===0)return {code:"fault",level:3,label:"Avería",reason:"Avería simulada: equipo fuera de servicio todo el día; no pudo entrar en generación."};
+  if(u.energy>0){
+   if(u.restriction&&u.energy+0.01<u.demand)return {code:"restricted",level:2,label:"Con restricción",reason:"Generó, pero una restricción de disponibilidad simulada limitó el despacho."};
+   if(u.service&&u.energy+0.01<u.demand)return {code:"service_partial",level:2,label:"Generó / mant.",reason:"Generó durante el día y tuvo una intervención de mantenimiento que limitó el despacho."};
+   return {code:"running",level:1,label:"Generó normal",reason:"Registró generación durante el día; no tiene una avería total registrada."+(u.energy+0.01<u.demand?" Hay una diferencia de despacho que se controla por separado.":"")};
+  }
+  if(u.service)return {code:"service",level:2,label:"Mantenimiento",reason:"Equipo sin generación durante el día, con intervención de mantenimiento registrada."};
+  if(u.avail<100)return {code:"unknown",level:2,label:"Indisponibilidad",reason:"Sin generación y con disponibilidad reducida; el histórico no identifica la causa técnica."};
+  if(u.demand>0)return {code:"notrun",level:2,label:"No despachado",reason:"Tenía demanda asignada pero no generó; sin avería registrada."};
+  return {code:"standby",level:null,label:"En reserva",reason:"Disponible, sin demanda asignada durante el día."};
+ }
+ win.COA={C,date,index,sum,pct,state,low,worst,fuelState,fuelPlan,prepare,snapshot,scenario,operation,plan,zones};
 })(window);

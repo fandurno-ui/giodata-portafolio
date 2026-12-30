@@ -69,3 +69,7 @@
 
 ## 0.16 — diagnóstico de alertas
 - El mapa y los equipos usan el mismo indicador de cumplimiento, no simplemente si el generador encendió. Ficha de central con causa cuantificada, semáforo por equipo, entregado/solicitado, estado individual y equipos sin demanda en gris. Diagnósticos específicos por capa y detalle general ordenado por gravedad. Las simulaciones ya no asignan demanda artificial a equipos originalmente sin despacho. KPI global identificado. Histórico intacto.
+
+## 0.17 — estado operativo vs. cumplimiento de generación
+- El mapa fijo conserva el cumplimiento contractual por central; la capa de generación en los equipos muestra el estado físico diario. Verde si generó sin restricción registrada; rojo solo si una avería simulada impide generar; amarillo para intervención/restricción o falta de causa; gris para reserva disponible. Las otras capas mantienen sus propios indicadores.
+- Los escenarios distribuyen indisponibilidad entre equipos individuales (averías completas en escenarios de riesgo y mantenimiento planificado en normal), en vez de reducir uniformemente la carga de todos. El despacho diario asignado no se reoptimiza automáticamente; reservas no despachadas permanecen visibles. Histórico original intacto; no se atribuyen averías a históricos sin causa registrada. La carga instantánea no se infiere a partir de MWh diarios.
