@@ -76,3 +76,6 @@
 
 ## 0.18 — presentación de proyectos en portada
 - Panel lateral translúcido con objetivo, tres beneficios y enlace a cada tablero; cierre por botón, Escape o clic exterior. Se mantiene la portada original, los enlaces sin JavaScript y la navegación modificada con Ctrl/Cmd. Acento naranja para energía, verde de portafolio para autopartes y GyF. No se modifican los tableros ni sus datos.
+
+## 0.19 — reapertura de presentación al regresar
+- Las tarjetas apuntan a la presentación del proyecto, no al tablero. Solo el botón Ingresar navega al tablero; enlaces de retorno usan la portada versionada. El diálogo se reinicia al salir y volver (incluida restauración del historial del navegador). La portada mantiene el diseño 0.18; sin modificaciones en cálculos o datos.
