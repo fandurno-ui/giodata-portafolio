@@ -59,3 +59,40 @@ a{color:#ce4609}button:focus-visible,a:focus-visible,select:focus-visible,input:
 
 /* 0.22 — mapa blanco, marcadores industriales y resumen equilibrado */
 .operation-layout .map-wrap{background:#fff;border-color:#e7e9ec}.operation-layout #planning{display:grid;grid-template-rows:auto auto minmax(62px,1fr) auto;gap:3px;width:100%;align-items:stretch;justify-items:stretch}.plan-summary{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:#606873;line-height:1.1}.plan-summary b{font-size:13px;color:inherit;font-weight:750}.plan-summary span:first-child b{color:#17191c}.plan-legend{justify-content:flex-start;font-size:10px;gap:10px}.plan-legend .capacity-key{height:2px;width:13px;background:#303740;border-radius:1px}.plan-combo{display:block;width:100%;height:100%;min-height:62px;overflow:visible}.plan-combo [data-plan-day]{cursor:pointer;outline:none}.plan-combo [data-plan-day]:hover>rect:first-of-type,.plan-combo [data-plan-day]:focus-visible>rect:first-of-type{fill:#fff0e5;stroke:#e9510b;stroke-width:1}.plan-note{font-size:9px;line-height:1.15}.overall-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;align-items:stretch;width:100%}.overall-item{display:grid;grid-template-rows:auto auto 6px;gap:4px;justify-items:center;align-content:center;padding:4px 3px;background:#fff;border:1px solid transparent;border-radius:7px;color:var(--state-color);cursor:pointer;min-width:0}.overall-item strong{font-size:clamp(20px,2vw,29px);line-height:1;font-weight:750;color:var(--state-color)}.overall-item span{font-size:11px;font-weight:650;white-space:nowrap;color:var(--state-color)}.overall-item i{display:block;width:100%;height:6px;background:var(--state-color);border-radius:3px}.overall-item:hover,.overall-item[aria-pressed="true"]{border-color:var(--state-color);background:#f8f9fa}.overall-note{text-align:center;color:#606873;font-size:10px;margin-top:3px}.operation-layout .truck-icon{width:42px;height:28px}.operation-layout .compact:has(.plan-combo){min-height:150px}.operation-layout .compact:has(.overall-grid){min-height:100px}@media(max-width:600px){.overall-grid{gap:4px}.overall-item span{font-size:10px}.plan-summary b{font-size:12px}.plan-legend{font-size:9px}.operation-layout .compact:has(.plan-combo){min-height:180px}}
+
+/* 0.23 — distribución aprobada: histórico arriba, cumplimiento y plan en paralelo */
+.operation-layout .map-wrap{background:#f5f6f8;border-color:#e3e6ea}
+.operation-layout .bottom{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(145px,.95fr) minmax(190px,1.25fr) minmax(87px,.75fr);gap:8px;min-width:0;min-height:0}
+.operation-layout .bottom>.kpi-block{grid-column:1}
+.operation-layout .bottom>.compact:last-child{grid-column:1;min-height:80px}
+.operational-pair{display:grid;grid-template-columns:minmax(0,.90fr) minmax(0,1.10fr);gap:8px;min-height:0;min-width:0}
+.operation-layout .operational-pair .compact,.operation-layout .monthly-card{min-height:0;padding:9px 10px;gap:4px;overflow:hidden}
+.operation-layout .compact h2{font-size:13px;line-height:1.2;flex:none}
+.operation-layout .context-scope{font-size:10px;color:#606873;line-height:1.15;flex:none;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.operation-layout #monthly{display:grid;grid-template-rows:auto minmax(70px,1fr) auto;min-height:0;gap:2px;align-items:stretch}
+.monthly-meta,.monthly-note{display:flex;justify-content:space-between;align-items:center;gap:6px;color:#606873;font-size:10px;line-height:1.15;flex-wrap:wrap}
+.monthly-legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.monthly-legend span{display:flex;align-items:center;gap:4px;white-space:nowrap}.monthly-legend i{display:inline-block;width:8px;height:8px;background:#e9510b;border-radius:1px}.monthly-legend span:last-child i{height:0;width:15px;background:none;border-top:2px dashed #303740}
+.monthly-combo,.plan-combo{width:100%;height:100%;min-height:0;display:block;overflow:visible}
+.monthly-combo [data-month],.plan-combo [data-plan-day]{cursor:pointer;outline:none}
+.monthly-combo [data-month]:hover>rect:first-of-type,.monthly-combo [data-month]:focus-visible>rect:first-of-type,.plan-combo [data-plan-day]:hover>rect:first-of-type,.plan-combo [data-plan-day]:focus-visible>rect:first-of-type{fill:#fff0e5;stroke:#e9510b;stroke-width:.7}
+.monthly-note button{font-size:10px;padding:2px 6px;min-height:20px;color:#ce4609;border-color:#e5e7eb}
+.operation-layout .operational-pair #generation{display:flex;flex-direction:column;justify-content:center;min-height:0;gap:3px}
+.fulfillment-gauge{display:grid;grid-template-columns:minmax(78px,1.15fr) minmax(80px,1fr);align-items:center;gap:4px;min-height:0;width:100%;height:100%}
+.fulfillment-ring{display:block;width:100%;max-height:152px;min-width:0;min-height:0}
+.fulfillment-values{display:grid;gap:8px;min-width:0}
+.fulfillment-values>div{display:grid;gap:3px;min-width:0}
+.fulfillment-values span{font-size:11px;color:#606873;line-height:1.1}
+.fulfillment-values strong{font-size:clamp(12px,1.12vw,18px);font-weight:720;letter-spacing:-.025em;line-height:1.15;white-space:nowrap;color:#17191c}
+.operation-layout .plan-card #planning{grid-template-rows:auto auto minmax(68px,1fr) auto;gap:3px}
+.plan-card .plan-summary{font-size:9px;gap:4px;align-items:baseline}.plan-card .plan-summary b{font-size:12px;white-space:nowrap}
+.plan-card .plan-legend{gap:6px;font-size:9px;justify-content:flex-start;flex-wrap:wrap}
+.plan-card .plan-note{font-size:9px;line-height:1.1}
+.context-card .overall-grid{gap:4px}.context-card .overall-item{padding:4px 1px}.context-card .overall-item span{font-size:10px}.context-card .overall-item strong{font-size:24px}
+.context-card .context-line{font-size:11px;gap:5px;line-height:1.2}.context-card .context-line strong{white-space:nowrap}
+@media(min-width:1050px){.coa{height:auto;min-height:100svh}.operation-layout{min-height:610px}.operation-layout .workspace{min-height:610px}.operation-layout .map-card{height:100%}}
+@media(min-width:1050px) and (min-height:850px){.coa{height:100svh;min-height:850px}.operation-layout{min-height:0}.operation-layout .workspace{min-height:0}.operation-layout .bottom{grid-template-rows:auto minmax(145px,.95fr) minmax(190px,1.25fr) minmax(87px,.75fr)}}
+@media(max-width:1049px){.operation-layout .bottom{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 210px 245px auto}.operation-layout .bottom>.compact:last-child{min-height:130px}.operation-layout .monthly-card,.operation-layout .operational-pair .compact{min-height:0}.fulfillment-ring{max-height:175px}}
+@media(max-width:600px){.operation-layout .bottom{grid-template-rows:auto 185px auto auto}.operational-pair{grid-template-columns:minmax(0,1fr);grid-template-rows:165px 210px}.fulfillment-gauge{grid-template-columns:minmax(100px,1fr) minmax(100px,1fr)}.fulfillment-values strong{font-size:15px}.fulfillment-ring{max-height:135px}.monthly-meta,.monthly-note{font-size:9px}}
+
+/* Evitar gráficos demasiado estrechos en resoluciones intermedias. */
+@media(min-width:1050px) and (max-width:1249px){.coa{height:auto;min-height:100svh}.operation-layout{grid-template-columns:minmax(0,1fr);min-height:0}.operation-layout .workspace{min-height:530px}.operation-layout .map-card{height:530px}.operation-layout .bottom{grid-template-rows:auto 190px 220px minmax(110px,auto)}.operation-layout .bottom>.compact:last-child{max-height:220px}.fulfillment-ring{max-height:175px}}

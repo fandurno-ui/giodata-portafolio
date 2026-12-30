@@ -1,10 +1,10 @@
 (function install(win){
- const names=["Óptimo","Normal","En riesgo","Crítico"],colors=["#17834b","#69a97a","#e1a51c","#d33d43"],keys=["perfect","normal","chaos1","chaos2"];
+ const names=["Óptimo","Normal","En riesgo","Crítico"],colors=["#17834b","#69a97a","#eab308","#d33d43"],keys=["perfect","normal","chaos1","chaos2"];
  const state=i=>({level:i,label:names[i],color:colors[i],key:keys[i]});
  const high=(n,a,b,c)=>!Number.isFinite(n)?null:state(n>=a?0:n>=b?1:n>=c?2:3);
  const low=(n,a,b,c)=>!Number.isFinite(n)?null:state(n<=a?0:n<=b?1:n<=c?2:3);
  const thresholds=c=>{const goal=c.availability,crit=Math.max(0,Math.min(goal-.2,c.critical));return [goal,Math.max(crit+.1,goal-2),crit]};
- const availability=(n,c)=>high(n,...thresholds(c)),fulfillment=n=>high(n,99,97,94),consumption=n=>low(Math.abs(n),2,4,7),receipt=(n,c)=>high(n,c.receipt,Math.max(0,c.receipt-1),Math.max(0,c.receipt-2.5)),autonomy=n=>!Number.isFinite(n)?null:state(n>5?0:n>=3?1:n>=1?2:3);
+ const availability=(n,c)=>high(n,...thresholds(c)),fulfillment=n=>high(n,99,97,96),consumption=n=>low(Math.abs(n),2,4,7),receipt=(n,c)=>high(n,c.receipt,Math.max(0,c.receipt-1),Math.max(0,c.receipt-2.5)),autonomy=n=>!Number.isFinite(n)?null:state(n>5?0:n>=3?1:n>=1?2:3);
  const worst=arr=>arr.filter(Boolean).reduce((a,b)=>!a||b.level>a.level?b:a,null);
  const markup=s=>s?'<span class="agg-state '+s.key+'" title="Estado de control"><i></i>'+s.label+'</span>':'';
  function preview(row,site,c,mode){
