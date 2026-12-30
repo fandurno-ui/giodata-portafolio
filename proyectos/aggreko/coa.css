@@ -96,3 +96,44 @@ a{color:#ce4609}button:focus-visible,a:focus-visible,select:focus-visible,input:
 
 /* Evitar gráficos demasiado estrechos en resoluciones intermedias. */
 @media(min-width:1050px) and (max-width:1249px){.coa{height:auto;min-height:100svh}.operation-layout{grid-template-columns:minmax(0,1fr);min-height:0}.operation-layout .workspace{min-height:530px}.operation-layout .map-card{height:530px}.operation-layout .bottom{grid-template-rows:auto 190px 220px minmax(110px,auto)}.operation-layout .bottom>.compact:last-child{max-height:220px}.fulfillment-ring{max-height:175px}}
+
+/* 0.24 — evitar recorte: las etiquetas de alcance no ocupan el área del gráfico. */
+.operation-layout .operational-pair{grid-template-rows:minmax(0,1fr);align-items:stretch}
+.operation-layout .operational-pair .compact{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);align-content:stretch;align-items:stretch;min-height:0;max-height:none}
+.operation-layout .operational-pair .compact>.context-scope{flex:0 0 auto;min-height:0;height:auto;align-self:start;line-height:1.2}
+.operation-layout .operational-pair .compact>#generation,.operation-layout .operational-pair .compact>#planning{flex:initial;height:100%;min-height:0;min-width:0}
+.operation-layout .operational-pair #generation{display:flex;justify-content:center;align-items:stretch}
+.operation-layout .operational-pair .fulfillment-gauge{height:100%;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-content:stretch;align-items:center;gap:6px}
+.operation-layout .fulfillment-ring{width:100%;height:100%;max-height:152px;min-height:0;align-self:center}
+.operation-layout .fulfillment-values{gap:5px;min-width:0}
+.operation-layout .fulfillment-values>div{gap:2px}
+.operation-layout .fulfillment-values span{font-size:10px;line-height:1.15}
+.operation-layout .fulfillment-values strong{font-size:clamp(12px,1.05vw,17px);line-height:1.15;white-space:normal;overflow-wrap:normal}
+.operation-layout .plan-card #planning{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;align-content:stretch;align-items:stretch;gap:3px}
+.operation-layout .plan-card .plan-combo,.operation-layout .monthly-card .monthly-combo{width:100%;height:100%;min-height:0;min-width:0;display:block;overflow:hidden;align-self:stretch}
+.operation-layout .plan-card .plan-summary{flex-wrap:wrap;gap:2px 6px;line-height:1.2}
+.operation-layout .plan-card .plan-legend{gap:3px 8px;line-height:1.15}
+.operation-layout .plan-card .plan-note{line-height:1.2}
+.operation-layout .monthly-card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:stretch}
+.operation-layout .monthly-card #monthly{height:100%;grid-template-rows:auto minmax(0,1fr) auto;min-width:0;min-height:0}
+.operation-layout .monthly-note button{white-space:nowrap}
+@media(min-width:1250px){
+ .coa{height:auto;min-height:100svh}
+ .operation-layout{min-height:650px;flex:1}
+ .operation-layout .workspace{min-height:0}
+ .operation-layout .bottom{grid-template-rows:auto minmax(145px,.95fr) minmax(196px,1.25fr) minmax(87px,.75fr)}
+ .operation-layout .bottom>.compact:last-child{max-height:none}
+}
+@media(min-width:1250px) and (min-height:890px){
+ .coa{height:100svh;min-height:890px}
+}
+@media(max-width:1249px){
+ .operation-layout .operational-pair{min-height:220px}
+}
+@media(max-width:600px){
+ .operation-layout .operational-pair{grid-template-rows:minmax(175px,auto) minmax(215px,auto)}
+ .operation-layout .operational-pair .compact{min-height:175px}
+ .operation-layout .plan-card{min-height:215px}
+ .operation-layout .fulfillment-ring{max-height:135px}
+ .operation-layout .fulfillment-values strong{font-size:15px}
+}
