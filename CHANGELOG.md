@@ -47,3 +47,7 @@
 ## 0.10 — rediseño COA
 - Fondo blanco, mapa a todo el ancho, límites de 24 jurisdicciones, resumen al pasar el cursor y detalle bajo demanda. Selección, zoom, capas y cálculos existentes conservados.
 - Geometría simplificada para visualización: SimpleMaps, archivo https://github.com/amaprieto/ar-geojson/blob/main/provincias%20(2).geojson. No es cartografía catastral.
+
+## 0.11 — composición vertical del COA
+- Mapa a la izquierda, demanda/entrega, planificación y alarmas apiladas a la derecha. Cuatro KPIs superiores y detalle bajo demanda conservados.
+- Encuadre de Argentina completa y botón Zona operativa; SVG ajustado al ancho y alto reales sin deformar la cartografía. Etiquetas de fechas completas y mayor área para alarmas.
