@@ -154,3 +154,6 @@
 
 ## 0.37 — herramientas de análisis y BI
 - Sección transversal breve de Microsoft Excel (avanzado) y Microsoft Power BI (conocimientos prácticos, en desarrollo; creación de tableros). Acceso en navegación, diseño responsivo y paleta personal. Sin afirmar certificaciones, dominio avanzado de Power BI o herramientas adicionales no confirmadas. No modifica los casos ni los tableros.
+
+## 0.38 — portada sectorial y alta tensión
+- La raíz conserva P00 como entrada. Tarjetas y presentaciones de proyectos por sector, sin nombres de empresas visibles; experiencia laboral conserva Aggreko. Foto real de torres de transmisión al atardecer de Eric Sonstroem (Wikimedia Commons, CC BY 2.0), con crédito, recorte visual y respaldo SVG local sin marcas. Se comparte la foto en el selector Energía del perfil. Tableros internos y cálculos conservados sin modificación.
