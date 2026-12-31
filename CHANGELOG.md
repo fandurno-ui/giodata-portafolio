@@ -160,3 +160,6 @@
 
 ## 0.39 — fotografía de energía en primer plano
 - Sustituye la foto lejana por PylonsSunset-5982.jpg de David R. Tribble (Loadmaster), CC BY-SA 3.0, con torres de transmisión en primer plano y cielo naranja. Actualiza créditos y encuadre en portada y perfil; mantiene estructura y tableros.
+
+## 0.40 — perfil compacto y lectura rápida
+- Reduce encabezado y textos redundantes; tarjetas muestran únicamente sector, rubro, miniatura y apertura. Cabecera móvil de una sola fila con regreso al portafolio; mantiene navegación completa en escritorio. Competencias transversales en dos columnas en móvil. Conserva contenido desplegable, herramientas BI, fotografías, mockups y enlaces; portada de entrada y tableros sin cambios funcionales.
