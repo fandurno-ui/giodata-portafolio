@@ -149,3 +149,5 @@ a{color:#ce4609}button:focus-visible,a:focus-visible,select:focus-visible,input:
 .operation-layout .monthly-card #monthly{display:block;min-width:0;min-height:0;flex:initial;overflow:hidden}
 .operation-layout .monthly-card .monthly-combo{width:100%;height:100%;display:block}
 @media(max-width:600px){.monthly-heading,.monthly-tools{gap:4px}.monthly-tools .monthly-legend{font-size:9px}}
+
+/* 0.28: allow vertical scrolling rather than clipped content at browser/OS scaling. */.coa{min-width:0}.coa footer{flex-wrap:wrap;align-items:center}.coa footer a{white-space:nowrap}.operation-layout .kpi strong{overflow-wrap:anywhere}.operation-layout .map-card,.operation-layout .bottom{min-width:0}@media(min-width:1250px){.coa{height:auto;min-height:100svh}.operation-layout{min-height:650px}.operation-layout .bottom{grid-template-rows:auto minmax(150px,auto) minmax(205px,auto) minmax(100px,auto)}}
