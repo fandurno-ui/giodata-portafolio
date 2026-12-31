@@ -148,3 +148,6 @@
 
 ## 0.35 — perfil ejecutivo visual
 - Conserva título y tres selectores sin gráficos. Reduce cada rama a datos/áreas destacadas, conceptos breves y detalle expandible en experiencia y aportes. Energía incluye ~600 MW de alcance laboral estimado (12 × 25 MW + 300 × 1 MW); no confundir con la simulación. Competencias compactas. Mockup SVG sin cifras, únicamente al final de cada rama, con botón directo al tablero y módulos anteriores en detalle optativo. Sin CV ni intereses personales; tableros intactos.
+
+## 0.36 — fotografías en las ramas del perfil
+- Cada selector incorpora una miniatura lateral del sector, reutilizando las imágenes ilustrativas existentes. Mantiene el título, subtítulo, orientación profesional, selección accesible y flecha de apertura. Adaptación a pantallas pequeñas; se elimina la imagen repetida al desplegar. Los tres mockups permanecen exclusivamente al final de cada rama, con sus enlaces intactos. No cambia ningún tablero.
