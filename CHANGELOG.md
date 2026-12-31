@@ -139,3 +139,6 @@
 ## 0.32 — navegación por áreas y resumen integral
 - A01/A02/A06 organizan las capas en Generación, Combustible, Planificación, Mantenimiento y Estado general, con submenús a mapas y tableros. Combustible reúne stock, consumo, logística, recepción y resumen de las 12 centrales. Móviles excluye abastecimiento, según el alcance del simulador.
 - Resumen general por defecto: seis indicadores, matriz interactiva por central, estados con criterios visibles, cierres diarios y filtros de día, mes, año y ventanas de 30/90/180 días; tendencias mensuales de diferencias negativas verificables y eficiencia ponderada por energía. El resumen integral abre todas las centrales aunque se haya seleccionado una en el mapa; otras vistas conservan el alcance. Los datos y factores térmicos siguen siendo simulados.
+
+## 0.33 — identidad visual personal
+- Paleta aprobada Cielo #E6F0FA, Océano #2F4E66, Coral #F26B5B (60/30/10 orientativo), limitada a la portada y al perfil. Nuevo diseño responsivo del perfil, navegación interna y enlaces a los tres casos existentes; experiencia y simulaciones diferenciadas. No incorpora intereses personales ni datos de contacto no provistos. Los tableros y sus versiones permanecen intactos.
