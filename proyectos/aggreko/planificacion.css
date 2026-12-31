@@ -40,3 +40,5 @@
 .resource-note{color:#646b75;font-size:11px;line-height:1.4;margin:0}
 @media(max-width:850px){.resource-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}#plan-table{min-width:620px}.dashboard .planning-open .agg-scenario:after{display:none}}
 @media(max-width:480px){.resource-kpis{gap:6px}.plan-kpi strong{font-size:21px}.resource-calendar{padding:9px!important}}
+
+.dashboard .resource-calendar .plan-input-row input:focus-visible,.dashboard .plan-cell:focus-visible{outline:2px solid #17191c;outline-offset:2px}.dashboard .plan-kpi strong{overflow-wrap:anywhere}.dashboard .plan-table-wrap{overscroll-behavior-inline:contain}
