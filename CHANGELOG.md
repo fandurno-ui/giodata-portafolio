@@ -142,3 +142,6 @@
 
 ## 0.33 — identidad visual personal
 - Paleta aprobada Cielo #E6F0FA, Océano #2F4E66, Coral #F26B5B (60/30/10 orientativo), limitada a la portada y al perfil. Nuevo diseño responsivo del perfil, navegación interna y enlaces a los tres casos existentes; experiencia y simulaciones diferenciadas. No incorpora intereses personales ni datos de contacto no provistos. Los tableros y sus versiones permanecen intactos.
+
+## 0.34 — perfil híbrido por ramas empresariales
+- Título común Control de gestión empresarial. Tres ramas equivalentes y seleccionables: Energía / Generación eléctrica; Comercio / Repuestos y accesorios de autos; Comercio y servicios / Tecnología y telefonía. Inicio neutral, detalles desplegables, URL compartible por rama y navegación atrás/adelante. Cuatro apartados por rama: experiencia, aportes, competencias y proyectos con enlaces directos a módulos existentes. Diferencia alcance laboral, aplicaciones de herramientas y simulaciones. Mantiene colores personales y deja tableros internos intactos.
