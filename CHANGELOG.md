@@ -151,3 +151,6 @@
 
 ## 0.36 — fotografías en las ramas del perfil
 - Cada selector incorpora una miniatura lateral del sector, reutilizando las imágenes ilustrativas existentes. Mantiene el título, subtítulo, orientación profesional, selección accesible y flecha de apertura. Adaptación a pantallas pequeñas; se elimina la imagen repetida al desplegar. Los tres mockups permanecen exclusivamente al final de cada rama, con sus enlaces intactos. No cambia ningún tablero.
+
+## 0.37 — herramientas de análisis y BI
+- Sección transversal breve de Microsoft Excel (avanzado) y Microsoft Power BI (conocimientos prácticos, en desarrollo; creación de tableros). Acceso en navegación, diseño responsivo y paleta personal. Sin afirmar certificaciones, dominio avanzado de Power BI o herramientas adicionales no confirmadas. No modifica los casos ni los tableros.

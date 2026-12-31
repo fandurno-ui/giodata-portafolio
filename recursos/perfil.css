@@ -141,3 +141,14 @@
 @media(max-width:760px){.hybrid-profile .branch-selectors{grid-template-columns:1fr;gap:10px}.hybrid-profile .branch-selector{grid-template-columns:clamp(75px,23vw,104px) minmax(0,1fr) 18px;gap:12px;padding:11px;min-height:104px}.hybrid-profile .branch-thumbnail{min-height:82px;max-height:110px}.hybrid-profile .branch-sector{font-size:19px}.hybrid-profile .branch-rubric{font-size:13px}.hybrid-profile .branch-focus{font-size:12px}.hybrid-profile .branch-rule{display:none}.hybrid-profile .branch-selector[aria-expanded=true]:after{display:none}}
 @media(max-width:360px){.hybrid-profile .branch-selector{grid-template-columns:65px minmax(0,1fr) 14px;gap:8px;padding:9px}.hybrid-profile .branch-sector{font-size:17px}.hybrid-profile .branch-rubric{font-size:12px}.hybrid-profile .branch-focus{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.hybrid-profile .branch-cta svg{transition:none}}
+
+/* 0.37 · Herramientas técnicas, capacidades diferenciadas sin escalas arbitrarias. */
+.hybrid-profile .professional-tools{min-width:0}
+.professional-tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.professional-tool{display:flex;align-items:flex-start;gap:14px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:12px;min-width:0}
+.tool-symbol{display:grid;place-items:center;width:45px;height:45px;flex:none;border-radius:9px;background:var(--sky);color:var(--ocean)}
+.tool-symbol svg{width:29px;height:29px}
+.professional-tool h3{font-size:18px;line-height:1.2;margin:0 0 5px;letter-spacing:-.02em}
+.tool-level{display:block;font-size:12px;font-weight:750;color:var(--ocean);margin-bottom:5px}
+.professional-tool p{font-size:13px;color:var(--muted);line-height:1.45;margin:0}
+@media(max-width:640px){.professional-tool-grid{grid-template-columns:1fr}.professional-tool{padding:13px;gap:12px}.professional-tool h3{font-size:16px}.tool-symbol{width:40px;height:40px}}
