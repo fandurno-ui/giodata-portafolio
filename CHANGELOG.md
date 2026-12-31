@@ -130,3 +130,6 @@
 ## 0.30 — detalle contextual de logística y planificación
 - Logística sustituye las tarjetas individuales no aplicables por solicitudes/recepciones del día, viajes en tránsito, horarios simulados, volumen pendiente, autonomía y stock estimado antes de próxima recepción a plena potencia. Solicitud aproximada al día de despacho; sin inventar pedidos pendientes sin registro. Conserva tanques externos y total interno.
 - Planificación presenta demanda/capacidad/margen por día, recursos estimados y preventivos próximos a nivel central; flota móvil a nivel total identificado, sin tarjetas por equipo ni asignaciones ficticias. Resto de capas mantiene detalle por equipo.
+
+## 0.31 — conciliación y control de combustible
+- Vista transversal desde A01/A02/A06/A09/A10: remitos y corrección ilustrativa a 15 °C, inventario teórico frente a medición independiente, proveedores/transportistas, calidad documental y tendencia de consumo por equipo (muestras diarias mensuales, no promedios ni telemetría). Tolerancias editables en la vista; alertas y control directivo usan 0,5% de demostración. Registros ficticios, sin atribución de pérdidas ni responsabilidades. La base operativa conserva entradas registradas; conciliación no ajusta automáticamente el inventario.

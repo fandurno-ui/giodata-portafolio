@@ -151,7 +151,7 @@ a{color:#ce4609}button:focus-visible,a:focus-visible,select:focus-visible,input:
 @media(max-width:600px){.monthly-heading,.monthly-tools{gap:4px}.monthly-tools .monthly-legend{font-size:9px}}
 
 /* 0.28: allow vertical scrolling rather than clipped content at browser/OS scaling. */.coa{min-width:0}.coa footer{flex-wrap:wrap;align-items:center}.coa footer a{white-space:nowrap}.operation-layout .kpi strong{overflow-wrap:anywhere}.operation-layout .map-card,.operation-layout .bottom{min-width:0}@media(min-width:1250px){.coa{height:auto;min-height:100svh}.operation-layout{min-height:650px}.operation-layout .bottom{grid-template-rows:auto minmax(150px,auto) minmax(205px,auto) minmax(100px,auto)}}
-/* 0.30 — isolate the map camera from content and status changes. */
+/* 0.31 — isolate the map camera from content and status changes. */
 .coa .operation-layout{align-items:start;min-height:0;flex:0 0 auto}
 .coa .operation-layout .workspace{align-self:start;min-height:0;height:auto;min-width:0}
 .coa .operation-layout .map-card{height:auto;min-height:0;flex:0 0 auto;width:100%}
@@ -168,10 +168,12 @@ a{color:#ce4609}button:focus-visible,a:focus-visible,select:focus-visible,input:
 @media(max-width:1249px){.coa .operation-layout .map-wrap{height:clamp(380px,60svh,600px)}.coa .operation-layout .bottom{grid-template-rows:auto 190px 230px 120px}.coa .operation-layout .monthly-card{height:190px}.coa .operation-layout .operational-pair{height:230px}}
 @media(max-width:600px){.coa .operation-layout .map-wrap{height:clamp(340px,57svh,520px)}.coa .operation-layout .bottom{grid-template-rows:auto 185px auto 120px}.coa .operation-layout .monthly-card{height:185px}.coa .operation-layout .operational-pair{height:auto;min-height:0}.coa .operation-layout .layer-emblem{width:43px;height:43px;top:9px;left:9px}}
 
-/* 0.30 — contextual operation details. */
+/* 0.31 — contextual operation details. */
 .coa .log-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #e9ebef;font-size:11px;line-height:1.3}
 .coa .log-row span{color:#606873}.coa .log-row b{font-weight:650;text-align:right;color:#272c33;font-variant-numeric:tabular-nums}
 .coa .log-next,.coa .log-trip{background:#f7f8f9;border:1px solid #e1e4e8;border-radius:9px;padding:9px 10px;margin:7px 0}
 .coa .log-next .section-title{margin-top:0}.coa .log-next .sub,.coa .log-trip .sub{margin:7px 0 0}
 .coa .log-trip-head{display:flex;align-items:center;gap:6px;font-size:11px;margin-bottom:5px}.coa .log-trip-head b{flex:1;min-width:0;overflow-wrap:anywhere}.coa .log-trip-head strong{white-space:nowrap}
 .coa .log-table-wrap{overflow-x:auto}.coa .log-table{width:100%;border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums}.coa .log-table td,.coa .log-table th{padding:7px 4px;text-align:right;border-bottom:1px solid #e5e7eb;white-space:nowrap}.coa .log-table th:first-child,.coa .log-table td:first-child{text-align:left}.coa .log-table th{font-size:10px;color:#606873}.coa .log-table tr.active{background:#fff0e5}.coa .log-table tr.active td:first-child{font-weight:700;color:#bd410a}
+
+.coa .audit-link{display:block;margin:6px 0 9px;padding:8px 10px;background:#fff3e9;border:1px solid #f2d5c1;border-radius:7px;color:#a43c0e;font-weight:650;font-size:11px;text-decoration:none}.coa .audit-link:hover{background:#ffe5d3}
