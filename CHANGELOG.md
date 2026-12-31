@@ -119,3 +119,6 @@
 - A05 y A07 retirados de navegación; A09 reemplazado por control directivo: recurrencia por oportunidad, comparación, evolución, Pareto MWh, eventos paginados y resumen imprimible. Causas y horarios ficticios etiquetados, sin sugerencias ni evaluación de personas.
 - A10 conserva histórico, elimina facturación e incorpora persistencia local por operación/mes base y utilización prevista. Alcance máximo 6 meses. LATAM independiente de escenarios argentinos.
 - Accesos contextuales al registro desde módulos; umbrales comunes de cumplimiento y disponibilidad. Se conservan commits anteriores.
+
+- Portada: acceso a perfil profesional separado de la demostración. No se publicaron datos de contacto, CV o LinkedIn sin fuente confirmada.
+- Autopartes: evaluación de cobertura hasta la recepción más próxima, comparación habitual/optimizada con presupuesto idéntico y búsqueda de productos. GyF: resultado operativo estimado y saldos de reparaciones según estado. Garantías por cohorte de operaciones observadas al cierre. Ajustes de CSS para evitar recortes al reducir la pantalla.
