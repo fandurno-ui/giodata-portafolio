@@ -133,3 +133,5 @@
 
 ## 0.31 — conciliación y control de combustible
 - Vista transversal desde A01/A02/A06/A09/A10: remitos y corrección ilustrativa a 15 °C, inventario teórico frente a medición independiente, proveedores/transportistas, calidad documental y tendencia de consumo por equipo (muestras diarias mensuales, no promedios ni telemetría). Tolerancias editables en la vista; alertas y control directivo usan 0,5% de demostración. Registros ficticios, sin atribución de pérdidas ni responsabilidades. La base operativa conserva entradas registradas; conciliación no ajusta automáticamente el inventario.
+
+- Tolerancias de conciliación y de inventario guardadas localmente y compartidas al navegar entre módulos. Estado de los marcadores de combustible/logística contempla incidencias documentales sin alterar la autonomía física. Histórico A10 muestra proporción de remitos verificados dentro de tolerancia y volúmenes corregidos, con pendientes separados.
