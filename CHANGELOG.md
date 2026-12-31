@@ -109,3 +109,7 @@
 ## 0.26 — escenarios en generación mensual A01
 - La generación mensual y su indicador circular recalculan todos los días del período hasta el cierre seleccionado con el mismo objetivo de despacho diario que utiliza el escenario operativo. Presión mensual determinista y variación diaria; demanda original intacta. El mes seleccionado permanece al cambiar de escenario. Los rótulos identifican escenario o histórico. No se simulan meses futuros como generación realizada.
 - Los módulos analíticos conservan la superposición de un día ya documentada; no se extrapolan balances de combustible o mantenimiento a una trayectoria mensual no validada. El histórico original queda intacto.
+
+## 0.27 — planificación de recursos A10
+- Vista de planificación independiente dentro de A10, alternable con histórico. Horizonte 3/6 meses desde el mes siguiente a la fecha operativa; días calendario reales, potencia y horas editables por mes y alcance de negocio/central. Parámetros ilustrativos de consumo e intervalo de servicio. Calendario naranja según demanda/capacidad mensual, cuatro indicadores y detalle reversible por celda. Transporte equivalente solo fijas; mantenimiento a plena carga, insumos y personal como índices, sin prescribir decisiones. El perfil mensual se conserva al cambiar horizonte; cambia al modificar fecha base o alcance. No se altera histórico ni escenarios diarios.
+- Resto de mejoras pendientes de A01/A03 y eliminación de módulos no incluidas en esta entrega.
