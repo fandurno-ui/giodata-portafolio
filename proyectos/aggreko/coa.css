@@ -151,3 +151,19 @@ a{color:#ce4609}button:focus-visible,a:focus-visible,select:focus-visible,input:
 @media(max-width:600px){.monthly-heading,.monthly-tools{gap:4px}.monthly-tools .monthly-legend{font-size:9px}}
 
 /* 0.28: allow vertical scrolling rather than clipped content at browser/OS scaling. */.coa{min-width:0}.coa footer{flex-wrap:wrap;align-items:center}.coa footer a{white-space:nowrap}.operation-layout .kpi strong{overflow-wrap:anywhere}.operation-layout .map-card,.operation-layout .bottom{min-width:0}@media(min-width:1250px){.coa{height:auto;min-height:100svh}.operation-layout{min-height:650px}.operation-layout .bottom{grid-template-rows:auto minmax(150px,auto) minmax(205px,auto) minmax(100px,auto)}}
+/* 0.29 — isolate the map camera from content and status changes. */
+.coa .operation-layout{align-items:start;min-height:0;flex:0 0 auto}
+.coa .operation-layout .workspace{align-self:start;min-height:0;height:auto;min-width:0}
+.coa .operation-layout .map-card{height:auto;min-height:0;flex:0 0 auto;width:100%}
+.coa .operation-layout .map-wrap{flex:0 0 auto;height:clamp(360px,calc(100svh - 300px),720px);min-height:0;max-height:none;width:100%;contain:layout size;isolation:isolate}
+.coa .operation-layout .map-wrap>#map{display:block;width:100%;height:100%;position:absolute;inset:0}
+.coa .operation-layout .bottom{align-self:start;min-height:0;grid-template-rows:auto minmax(150px,auto) minmax(205px,auto) 120px}
+.coa .operation-layout .bottom>.compact:last-child{height:120px;min-height:120px;max-height:120px}
+.coa .operation-layout .bottom #alarms{height:100%;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.coa .operation-layout .monthly-card{height:160px;min-height:160px}
+.coa .operation-layout .operational-pair{min-height:205px;height:205px}
+.coa .operation-layout .layer-emblem{position:absolute;top:11px;left:11px;z-index:4;width:48px;height:48px;pointer-events:none;user-select:none;filter:drop-shadow(0 2px 3px #30374018)}
+.coa .operation-layout .map-wrap .layer-emblem svg{position:static;inset:auto;display:block;width:100%;height:100%;cursor:inherit;overflow:visible}
+.coa .operation-layout .map-head,.coa .operation-layout .layers,.coa .operation-layout .legend{flex-shrink:0}
+@media(max-width:1249px){.coa .operation-layout .map-wrap{height:clamp(380px,60svh,600px)}.coa .operation-layout .bottom{grid-template-rows:auto 190px 230px 120px}.coa .operation-layout .monthly-card{height:190px}.coa .operation-layout .operational-pair{height:230px}}
+@media(max-width:600px){.coa .operation-layout .map-wrap{height:clamp(340px,57svh,520px)}.coa .operation-layout .bottom{grid-template-rows:auto 185px auto 120px}.coa .operation-layout .monthly-card{height:185px}.coa .operation-layout .operational-pair{height:auto;min-height:0}.coa .operation-layout .layer-emblem{width:43px;height:43px;top:9px;left:9px}}

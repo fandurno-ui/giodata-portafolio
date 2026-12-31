@@ -122,3 +122,7 @@
 
 - Portada: acceso a perfil profesional separado de la demostración. No se publicaron datos de contacto, CV o LinkedIn sin fuente confirmada.
 - Autopartes: evaluación de cobertura hasta la recepción más próxima, comparación habitual/optimizada con presupuesto idéntico y búsqueda de productos. GyF: resultado operativo estimado y saldos de reparaciones según estado. Garantías por cohorte de operaciones observadas al cierre. Ajustes de CSS para evitar recortes al reducir la pantalla.
+
+## 0.29 — Mapa operativo estable e identificación visual
+- Encuadre y zoom independientes de escenarios, capas y contenido del panel de alarmas. Tamaño del mapa determinado por la ventana, no por la altura de otras tarjetas. Redimensionado actualiza el lienzo sin alterar la cámara. Encuadre, zona operativa, zoom, arrastre y cambio de negocio conservan su comportamiento explícito.
+- Identificador fijo por capa, en naranja/negro/blanco, separado del SVG geográfico. Marcadores de generación con pin y rayo de estado; consumo con medidor, planificación con calendario, estado general con cuadrícula; se mantienen surtidores proporcionales, llaves y camiones. Agrupaciones móviles conservan el número de equipos.
