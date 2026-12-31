@@ -113,3 +113,9 @@
 ## 0.27 — planificación de recursos A10
 - Vista de planificación independiente dentro de A10, alternable con histórico. Horizonte 3/6 meses desde el mes siguiente a la fecha operativa; días calendario reales, potencia y horas editables por mes y alcance de negocio/central. Parámetros ilustrativos de consumo e intervalo de servicio. Calendario naranja según demanda/capacidad mensual, cuatro indicadores y detalle reversible por celda. Transporte equivalente solo fijas; mantenimiento a plena carga, insumos y personal como índices, sin prescribir decisiones. El perfil mensual se conserva al cambiar horizonte; cambia al modificar fecha base o alcance. No se altera histórico ni escenarios diarios.
 - Resto de mejoras pendientes de A01/A03 y eliminación de módulos no incluidas en esta entrega.
+
+## 0.28 — Consolidación y control directivo
+- Serie diaria por escenario única para generación, disponibilidad y consumo; balances consecutivos de combustible fijo, viajes con horario. A01, A03 y A10 comparten fecha de corte. A04 seguimiento de horas por equipo al cierre. Ícono de surtidor con relleno proporcional. Se mantienen datos diarios simulados; no telemetría. Mantenimiento de escenarios modelado al cierre, no trayectoria física predictiva.
+- A05 y A07 retirados de navegación; A09 reemplazado por control directivo: recurrencia por oportunidad, comparación, evolución, Pareto MWh, eventos paginados y resumen imprimible. Causas y horarios ficticios etiquetados, sin sugerencias ni evaluación de personas.
+- A10 conserva histórico, elimina facturación e incorpora persistencia local por operación/mes base y utilización prevista. Alcance máximo 6 meses. LATAM independiente de escenarios argentinos.
+- Accesos contextuales al registro desde módulos; umbrales comunes de cumplimiento y disponibilidad. Se conservan commits anteriores.
