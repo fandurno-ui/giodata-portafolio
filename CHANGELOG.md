@@ -157,3 +157,6 @@
 
 ## 0.38 — portada sectorial y alta tensión
 - La raíz conserva P00 como entrada. Tarjetas y presentaciones de proyectos por sector, sin nombres de empresas visibles; experiencia laboral conserva Aggreko. Foto real de torres de transmisión al atardecer de Eric Sonstroem (Wikimedia Commons, CC BY 2.0), con crédito, recorte visual y respaldo SVG local sin marcas. Se comparte la foto en el selector Energía del perfil. Tableros internos y cálculos conservados sin modificación.
+
+## 0.39 — fotografía de energía en primer plano
+- Sustituye la foto lejana por PylonsSunset-5982.jpg de David R. Tribble (Loadmaster), CC BY-SA 3.0, con torres de transmisión en primer plano y cielo naranja. Actualiza créditos y encuadre en portada y perfil; mantiene estructura y tableros.
