@@ -126,3 +126,7 @@
 ## 0.29 — Mapa operativo estable e identificación visual
 - Encuadre y zoom independientes de escenarios, capas y contenido del panel de alarmas. Tamaño del mapa determinado por la ventana, no por la altura de otras tarjetas. Redimensionado actualiza el lienzo sin alterar la cámara. Encuadre, zona operativa, zoom, arrastre y cambio de negocio conservan su comportamiento explícito.
 - Identificador fijo por capa, en naranja/negro/blanco, separado del SVG geográfico. Marcadores de generación con pin y rayo de estado; consumo con medidor, planificación con calendario, estado general con cuadrícula; se mantienen surtidores proporcionales, llaves y camiones. Agrupaciones móviles conservan el número de equipos.
+
+## 0.30 — detalle contextual de logística y planificación
+- Logística sustituye las tarjetas individuales no aplicables por solicitudes/recepciones del día, viajes en tránsito, horarios simulados, volumen pendiente, autonomía y stock estimado antes de próxima recepción a plena potencia. Solicitud aproximada al día de despacho; sin inventar pedidos pendientes sin registro. Conserva tanques externos y total interno.
+- Planificación presenta demanda/capacidad/margen por día, recursos estimados y preventivos próximos a nivel central; flota móvil a nivel total identificado, sin tarjetas por equipo ni asignaciones ficticias. Resto de capas mantiene detalle por equipo.
