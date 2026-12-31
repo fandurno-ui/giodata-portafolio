@@ -145,3 +145,6 @@
 
 ## 0.34 — perfil híbrido por ramas empresariales
 - Título común Control de gestión empresarial. Tres ramas equivalentes y seleccionables: Energía / Generación eléctrica; Comercio / Repuestos y accesorios de autos; Comercio y servicios / Tecnología y telefonía. Inicio neutral, detalles desplegables, URL compartible por rama y navegación atrás/adelante. Cuatro apartados por rama: experiencia, aportes, competencias y proyectos con enlaces directos a módulos existentes. Diferencia alcance laboral, aplicaciones de herramientas y simulaciones. Mantiene colores personales y deja tableros internos intactos.
+
+## 0.35 — perfil ejecutivo visual
+- Conserva título y tres selectores sin gráficos. Reduce cada rama a datos/áreas destacadas, conceptos breves y detalle expandible en experiencia y aportes. Energía incluye ~600 MW de alcance laboral estimado (12 × 25 MW + 300 × 1 MW); no confundir con la simulación. Competencias compactas. Mockup SVG sin cifras, únicamente al final de cada rama, con botón directo al tablero y módulos anteriores en detalle optativo. Sin CV ni intereses personales; tableros intactos.
