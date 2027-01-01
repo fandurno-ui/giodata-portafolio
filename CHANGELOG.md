@@ -184,3 +184,6 @@
 
 ## 0.47 — jerarquía de azules del perfil
 - Suaviza el fondo de Qué puedo aportar en las tres ramas a #42647A. Conserva Mi enfoque de gestión en azul océano #2F4E66, acentos coral y textos blancos. Sin otros cambios visuales o funcionales.
+
+## 0.48 — llamado a la acción en las áreas profesionales
+- Cada selector incorpora «Ver experiencia y aportes» con acento coral y flecha destacada. Al expandirse indica «Ocultar información». Toda la tarjeta conserva su interacción y navegación existente; no se agrega un botón separado ni se modifica ningún panel de contenido.
