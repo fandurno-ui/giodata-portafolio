@@ -235,3 +235,6 @@
 
 ## 0.64 — experiencia en mantenimiento energético
 - Incorpora Disponibilidad y mantenimiento en Mi experiencia: seguimiento de horas de equipos y disponibilidad, e información de apoyo a Operaciones. Separa combustible y abastecimiento para evitar duplicación. No atribuye al titular la programación ni ejecución de mantenimientos. Sin cambios en otras ramas o tableros.
+
+## 0.65 — enfoque de gestión integrado
+- Fusiona Qué puedo aportar y Mi enfoque de gestión en una cuadrícula sectorial de cuatro aportes, azul océano #2F4E66 y acentos coral. El enfoque general aparece solo si no hay rama seleccionada. Actualiza el acceso de navegación al enfoque visible, mantiene los detalles de experiencia, los indicadores, los mockups y los enlaces a proyectos. Sin cambios en tableros.
