@@ -169,3 +169,6 @@
 
 ## 0.42 — alineación de Mi enfoque de gestión
 - Cuadrícula uniforme de cuatro pasos. En móvil se ubican los íconos arriba de los títulos, con alturas de texto homogéneas, dos columnas y filas iguales; se conserva la lectura horizontal en pantallas grandes. Sin cambios en los textos, proyectos ni herramientas.
+
+## 0.43 — perfil orientado al negocio y alcance internacional
+- Retira la referencia a formación del enfoque y el bloque de herramientas BI (incluido su enlace de navegación). Energía: generador para 300 equipos móviles, 8 países de Latinoamérica, información internacional y reportes LATAM sin referencia a software. Centro de Control 24/7 y operación continua con icono de monitor. Sexto indicador: ≈1.400 camiones cisterna mensuales en temporada alta, marcado como estimación ilustrativa para centrales fijas (47.250.000 L / 33.000 L = 1.432 cargas equivalentes), no registro histórico. Cuadrícula simétrica en móvil, tablet y escritorio. Sin cambios en los tableros.
