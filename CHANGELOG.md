@@ -229,3 +229,6 @@
 
 ## 0.62 — Argentina en una fila y combustible debajo
 - Potencia, centrales fijas y generadores móviles en tres columnas, igual que Latinoamérica. Combustible en franja inferior de ancho completo con icono, valor y descripción. Conserva los valores y la distinción de la estimación de abastecimiento; sin otros cambios.
+
+## 0.63 — alineación de los indicadores energéticos
+- Unifica las tres columnas de Argentina y Latinoamérica, los márgenes, iconos, tamaños numéricos, unidades y espaciados. Alinea la franja de combustible a esas mismas guías, con icono y cifra en la primera columna y descripción en las dos siguientes. Compacta el encabezado sin cambiar datos, colores ni otras ramas.
