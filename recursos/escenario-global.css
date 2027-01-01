@@ -1,0 +1,33 @@
+/* 0.69 · Barra global de escenarios de energía */
+.global-top{display:grid;gap:8px;min-width:0;flex:none;width:100%}
+.global-top .portfolio-nav{margin:0;justify-self:start}
+.global-scenario{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#f6f7f8;border:1px solid #e1e4e8;border-radius:10px;padding:9px 12px;color:#25292e;min-width:0}
+.global-scenario-title{font-size:11px;font-weight:750;line-height:1.2;white-space:nowrap}
+.global-modes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;min-width:0;flex:1;max-width:490px}
+.global-modes button{--mode-color:#818894;min-width:0;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:12px;font-weight:600;line-height:1.2;padding:6px 8px;min-height:34px;border:1px solid #dce0e5;border-radius:7px;background:#fff;color:#25292e;cursor:pointer}
+.global-modes button:is([data-scenario=perfect],[data-operation=perfect],[data-historic-mode=perfect],[data-mode=perfect],[data-fuel-mode=perfect]){--mode-color:#17834b}
+.global-modes button:is([data-scenario=normal],[data-operation=normal],[data-historic-mode=normal],[data-mode=normal],[data-fuel-mode=normal]){--mode-color:#69a97a}
+.global-modes button:is([data-scenario=chaos1],[data-operation=chaos1],[data-historic-mode=chaos1],[data-mode=chaos1],[data-fuel-mode=chaos1]){--mode-color:#d6a015}
+.global-modes button:is([data-scenario=chaos2],[data-operation=chaos2],[data-historic-mode=chaos2],[data-mode=chaos2],[data-fuel-mode=chaos2]){--mode-color:#d33d43}
+.global-modes button::before{content:"";display:block;flex:none;width:8px;height:8px;border-radius:50%;background:var(--mode-color)}
+.global-modes button[aria-pressed=true]{background:#fff;border-color:var(--mode-color);box-shadow:inset 0 0 0 1px var(--mode-color);font-weight:800;color:#17191b}
+.global-date{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:11px;font-weight:650;color:#454b53;margin-left:auto}
+.global-date input{min-height:34px;border:1px solid #cdd2d8;background:#fff;color:#25292e;border-radius:7px;padding:4px 6px;font-size:12px;min-width:0;max-width:145px;color-scheme:light}
+.global-note{flex-basis:100%;font-size:10px;color:#626a73;line-height:1.3}
+.global-note:empty,.global-scenario [hidden]{display:none!important}
+:is(.coa,.dash,.director,.main):has(>.global-top){height:auto!important;min-height:100svh}
+:is(.header,.top,.dash-header,.director-header)>div:first-child{min-width:0}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) label{min-width:0}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) select{white-space:nowrap;max-width:100%;font-size:12px;min-height:34px}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) label:has(select:is(#module,#module-nav)){min-width:174px}
+.maintenance-table td.maint-overdue-cell{background:#fce8e8;color:#a92333;font-weight:750}
+@media(max-width:760px){
+.global-scenario{gap:8px;padding:9px}.global-scenario-title{flex-basis:100%}.global-modes{flex-basis:100%;max-width:none}.global-modes button{flex-direction:column;gap:4px;font-size:clamp(10px,2.8vw,12px);padding:6px 2px;min-height:42px}.global-date{margin:0;justify-content:space-between;width:100%}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar){width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) label{min-width:0!important;width:100%;max-width:none}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) select{width:100%;max-width:none;font-size:clamp(11px,3vw,13px);padding-left:6px;padding-right:4px}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) label:has(select:is(#module,#module-nav)){grid-column:1/-1}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) label:has(select:is(#business,[data-filter=business])){grid-column:1/-1}
+:is(.header,.top,.dash-header,.director-header) :is(.filters,.toolbar) button{min-width:0;white-space:nowrap;font-size:11px}
+}
+@media print{.global-top{display:none!important}}

@@ -247,3 +247,6 @@
 
 ## 0.68 — A04 dedicado al mantenimiento
 - Renombra A04 a Gestión de mantenimiento. Retira el estado de disponibilidad, KPIs de potencia y disponibilidad, gráficos de disponibilidad y distribución duplicada de horas. Conserva filtros, escenarios, fecha, resumen interactivo de vencimientos, selector de central/flota, listado íntegro de equipos y acceso a recurrencias. No modifica la disponibilidad del COA ni la lógica de simulación. El módulo sigue siendo descriptivo, no emite órdenes de trabajo.
+
+## 0.69 — navegación y escenarios globales de energía
+- Barra común después de Anterior/Portafolio en COA (A01/A02/A06), A03/A04/A08, A09, A10 y control de combustible; cinco opciones con puntos de estado, fecha operativa, selección directa de histórico y persistencia al navegar atrás entre módulos. LATAM conserva su modelo independiente. Nombres abreviados, controles en una línea y eliminación de códigos redundantes sobre el título. A04 resalta solo celdas vencidas mayores a cero, y el acceso de disponibilidad de A10 lleva al COA. Sin cambios a los cálculos.
