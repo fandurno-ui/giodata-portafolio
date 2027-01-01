@@ -241,3 +241,6 @@
 
 ## 0.66 — A04 seguimiento de mantenimiento por operación
 - Sustituye el listado truncado por una vista completa con selector de central/flota, sincronizado con los filtros generales, resumen por operación y todos los equipos al elegir una central. Prioriza por horas hasta servicio; filtros de estado, fecha de corte y exceso de horas. Usa el mismo modelo de equipos y 300 h entre preventivos, sin programar intervenciones. Conserva KPIs y tres gráficos existentes.
+
+## 0.67 — gráficos de disponibilidad A04
+- Escala mensual 90–100% por defecto, ampliable hacia abajo si los datos lo requieren; objetivo 98% (configurable), mínimo y máximo y valores exactos en los puntos. El gráfico por operación usa 0–100%, orden de menor a mayor y colores del estado de disponibilidad (no de generación). No altera la simulación ni el seguimiento de equipos; una serie estable se conserva estable.
