@@ -199,3 +199,6 @@
 
 ## 0.52 — precisión de experiencia comercial
 - Aclara que en canales digitales la función era evaluar publicaciones e imágenes y proponer mejoras al equipo responsable, no realizar fotografías. Sin cambios en diseño ni tableros.
+
+## 0.53 — recorrido de las áreas profesionales
+- Elimina el acceso Cambiar área al inicio de los tres paneles para no interrumpir la lectura. Conserva Volver a las áreas al final de cada rama, los selectores superiores y el contenido completo.
