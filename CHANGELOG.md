@@ -214,3 +214,6 @@
 
 ## 0.57 — gestión de ventas en servicio técnico y comercio
 - Incorpora Gestión de ventas como primer apartado de Mi experiencia en Tecnología y telefonía, diferenciando el seguimiento comercial de inventarios, reparaciones y administración. Conserva los demás contenidos y el diseño.
+
+## 0.58 — alcance de Argentina y Latinoamérica
+- Intercambia las posiciones de combustible y Latinoamérica para distinguir la logística argentina. Añade junto a los 8 países una potencia fija estimada de 2.000 MW, bajo el supuesto indicado de aproximadamente 250 MW por país. Mantiene seis indicadores, con etiqueta de estimación y adaptación del valor doble a anchos reducidos. Sin cambios en los tableros ni demás contenidos.
