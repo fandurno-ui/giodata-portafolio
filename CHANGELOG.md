@@ -178,3 +178,6 @@
 
 ## 0.45 — simplificación de las ramas profesionales
 - Retira el bloque redundante de competencias específicas de las tres ramas. Conserva experiencia, aportes, indicadores, mockups y accesos a tableros. Sin modificaciones a los casos internos.
+
+## 0.46 — enfoque de gestión compacto
+- Retira alturas mínimas artificiales y alinea iconos, títulos y descripciones por filas compartidas (subgrid con fallback). Dos columnas en móvil/tablet, cuatro en escritorio; menor separación y padding. Prueba visual del bloque aislado en Chromium a 320, 360, 393, 480, 768, 950, 1024 y 1280 px. Textos, colores, navegación y tableros intactos.

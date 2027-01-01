@@ -269,3 +269,18 @@
 .hybrid-profile .approach .section-heading{margin-bottom:18px}
 @media(min-width:1150px){#rama-energia .compact-metrics{grid-template-columns:repeat(6,minmax(0,1fr));gap:0}#rama-energia .compact-metrics article:nth-child(3n){border-right:1px solid var(--line)}#rama-energia .compact-metrics article:last-child{border-right:0}}
 @media(max-width:560px){#rama-energia .compact-metrics{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}#rama-energia .compact-metrics article:nth-child(3n){border-right:1px solid var(--line)}#rama-energia .compact-metrics article:nth-child(2n){border-right:0}#rama-energia .compact-metrics b{font-size:27px}#rama-energia .compact-metrics small{font-size:11px}.energy-metric-notes .branch-note{font-size:11px}}
+
+/* 0.46 · Bloque de enfoque compacto y alineado. */
+.hybrid-profile .approach{padding:clamp(16px,2.2vw,24px)}
+.hybrid-profile .approach .section-heading{margin:0 0 14px}
+.hybrid-profile .approach-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;gap:6px 18px;align-items:start}
+.hybrid-profile .approach-steps li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:30px auto auto;gap:6px;align-items:start;align-content:start;min-width:0;padding:0}
+.hybrid-profile .approach-steps li::after{display:none}
+.hybrid-profile .approach-steps li>div{display:contents}
+.hybrid-profile .approach-icon{width:30px;height:30px}
+.hybrid-profile .approach-icon svg{width:20px;height:20px}
+.hybrid-profile .approach-steps b{display:block;font-size:14px;line-height:1.25;margin:0;color:white}
+.hybrid-profile .approach-steps p{font-size:12px;line-height:1.4;margin:0;color:var(--sky)}
+@supports (grid-template-rows:subgrid){.hybrid-profile .approach-steps li{grid-row:span 3;grid-template-rows:subgrid;row-gap:6px}}
+@media(max-width:950px){.hybrid-profile .approach-steps{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}.hybrid-profile .approach-steps li:nth-child(-n+2) p{margin-bottom:9px}}
+@media(max-width:480px){.hybrid-profile .approach .section-heading{font-size:20px;margin-bottom:12px}.hybrid-profile .approach-steps b{font-size:13px}.hybrid-profile .approach-steps p{font-size:12px}.hybrid-profile .approach-steps{column-gap:12px}}
