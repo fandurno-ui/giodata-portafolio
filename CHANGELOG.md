@@ -238,3 +238,6 @@
 
 ## 0.65 — enfoque de gestión integrado
 - Fusiona Qué puedo aportar y Mi enfoque de gestión en una cuadrícula sectorial de cuatro aportes, azul océano #2F4E66 y acentos coral. El enfoque general aparece solo si no hay rama seleccionada. Actualiza el acceso de navegación al enfoque visible, mantiene los detalles de experiencia, los indicadores, los mockups y los enlaces a proyectos. Sin cambios en tableros.
+
+## 0.66 — A04 seguimiento de mantenimiento por operación
+- Sustituye el listado truncado por una vista completa con selector de central/flota, sincronizado con los filtros generales, resumen por operación y todos los equipos al elegir una central. Prioriza por horas hasta servicio; filtros de estado, fecha de corte y exceso de horas. Usa el mismo modelo de equipos y 300 h entre preventivos, sin programar intervenciones. Conserva KPIs y tres gráficos existentes.

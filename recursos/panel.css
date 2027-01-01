@@ -5,3 +5,26 @@
 @media(max-width:680px){.workspace{display:block}.sidebar{padding:12px 14px;border-right:0;border-bottom:1px solid var(--border);gap:5px}.sidebar .company{margin:0;font-size:17px}.sidebar .home{margin:0}.sidebar nav,.sidebar .other{display:none}.mobile-nav{display:block;width:100%}.main{padding:12px}.charts{grid-template-columns:1fr}.chart{height:245px}.kpi .value{font-size:23px}.kpi{padding:10px;min-height:83px}.filters label{flex:1;min-width:105px}.filters select{max-width:none;width:100%}.foot{font-size:9px}}
 
 /* 0.28: flexible layout for Windows scaling, search and contextual access. */.product-filter input{width:100%;min-width:120px;max-width:210px}.product-filter select{max-width:210px}.workspace .main{min-width:0}.main .charts{min-height:370px}.main .chart{min-height:170px}.main .kpis{flex-shrink:0}.workspace .main .foot{flex-shrink:0}.main .top .filters{max-width:100%;flex-wrap:wrap}@media(min-width:1050px){.workspace,.workspace .main,body[data-company="energy"] .main{height:auto;min-height:100svh}.workspace .main .charts{grid-auto-rows:minmax(200px,1fr);grid-template-rows:repeat(2,minmax(200px,1fr))}}@media(max-width:1049px){.workspace .main .charts{min-height:0}}
+/* 0.66 · Seguimiento de mantenimiento A04, vista completa por operación. */
+body[data-company="energy"] .main:has(.maintenance-detail){height:auto;min-height:100svh}
+.maintenance-detail{min-width:0;flex:none;display:grid;gap:12px;padding:14px}
+.maintenance-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.maintenance-head h2{font-size:17px;margin:0 0 3px;color:#202326}
+.maintenance-head p,.maintenance-foot,.maintenance-hint{font-size:12px;color:#626a73;margin:0;line-height:1.4}
+.maintenance-head label,.maintenance-tools label{display:grid;gap:4px;font-size:12px;font-weight:650;color:#343940}
+.maintenance-head select,.maintenance-tools select{min-height:36px;border:1px solid #cdd1d6;border-radius:7px;background:#fff;color:#202326;max-width:100%}
+.maintenance-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.maint-count{display:grid;text-align:left;gap:4px;border-radius:8px;border:1px solid #e0e3e8;background:#f8f9fa;padding:9px;min-width:0}
+.maint-count b{font-size:21px;line-height:1.1}.maint-count span{font-size:11px;line-height:1.3}.maint-count[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-2px}
+.maint-status{display:inline-block;padding:3px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap}
+.maint-count.overdue,.maint-status.overdue{color:#a92333;background:#fcebed}.maint-count.near,.maint-status.near{color:#805600;background:#fff4d6}.maint-count.watch,.maint-status.watch{color:#376646;background:#eaf4ed}.maint-count.ok,.maint-status.ok{color:#12643a;background:#e3f3e8}
+.maintenance-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#626a73}
+.maintenance-table{overflow:auto;max-height:440px;border:1px solid #e2e5e9;border-radius:8px}
+.maintenance-table table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}
+.maintenance-table th,.maintenance-table td{padding:9px 10px;border-bottom:1px solid #e6e8eb;vertical-align:middle}
+.maintenance-table th{position:sticky;top:0;background:#f4f5f7;color:#343940;z-index:1;font-size:11px}
+.maintenance-table td small{display:block;color:#a92333;font-size:10px}
+.maint-site-link{border:0;background:none;padding:0;color:#202326;font-weight:700;text-align:left;min-height:32px}
+.maintenance-empty{padding:12px;text-align:center;color:#626a73}
+body[data-company="energy"] .main:has(.maintenance-detail) .charts{grid-template-rows:auto}
+@media(max-width:600px){.maintenance-detail{padding:12px;gap:10px}.maintenance-head label{width:100%}.maintenance-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.maintenance-table th,.maintenance-table td{padding:8px 6px;font-size:11px}.maintenance-table table{min-width:0}.maintenance-table td:first-child{white-space:nowrap}.maintenance-table{max-height:500px}.maintenance-tools label{width:100%}}
