@@ -232,3 +232,6 @@
 
 ## 0.63 — alineación de los indicadores energéticos
 - Unifica las tres columnas de Argentina y Latinoamérica, los márgenes, iconos, tamaños numéricos, unidades y espaciados. Alinea la franja de combustible a esas mismas guías, con icono y cifra en la primera columna y descripción en las dos siguientes. Compacta el encabezado sin cambiar datos, colores ni otras ramas.
+
+## 0.64 — experiencia en mantenimiento energético
+- Incorpora Disponibilidad y mantenimiento en Mi experiencia: seguimiento de horas de equipos y disponibilidad, e información de apoyo a Operaciones. Separa combustible y abastecimiento para evitar duplicación. No atribuye al titular la programación ni ejecución de mantenimientos. Sin cambios en otras ramas o tableros.
