@@ -286,7 +286,7 @@
 @media(max-width:480px){.hybrid-profile .approach .section-heading{font-size:20px;margin-bottom:12px}.hybrid-profile .approach-steps b{font-size:13px}.hybrid-profile .approach-steps p{font-size:12px}.hybrid-profile .approach-steps{column-gap:12px}}
 
 /* 0.47 · Jerarquía cromática: aportes en azul intermedio; enfoque en océano. */
-.hybrid-profile .branch-card.contribution{background:#42647A;border-color:#42647A}
+.hybrid-profile .branch-card.contribution{background:#395970;border-color:#395970}
 
 /* 0.48 · Llamado a la acción visible en los tres selectores, sin botones anidados. */
 .hybrid-profile .branch-action{display:inline-flex;align-items:center;gap:5px;margin-top:2px;color:var(--ocean);font-size:12px;font-weight:750;line-height:1.3}

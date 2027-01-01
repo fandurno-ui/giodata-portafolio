@@ -193,3 +193,6 @@
 
 ## 0.50 — círculo coral en las flechas
 - Aplica fondo coral sólido #F26B5B y flecha azul oscuro #162E40 en los tres selectores, abiertos y cerrados. Conserva tamaños, contenido y comportamiento.
+
+## 0.51 — ajuste del azul de aportes
+- Oscurece ligeramente Qué puedo aportar de #42647A a #395970, manteniendo Mi enfoque de gestión en #2F4E66. Aplica a las tres ramas; sin otros cambios.
