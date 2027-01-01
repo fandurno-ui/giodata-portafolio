@@ -172,3 +172,6 @@
 
 ## 0.43 — perfil orientado al negocio y alcance internacional
 - Retira la referencia a formación del enfoque y el bloque de herramientas BI (incluido su enlace de navegación). Energía: generador para 300 equipos móviles, 8 países de Latinoamérica, información internacional y reportes LATAM sin referencia a software. Centro de Control 24/7 y operación continua con icono de monitor. Sexto indicador: ≈1.400 camiones cisterna mensuales en temporada alta, marcado como estimación ilustrativa para centrales fijas (47.250.000 L / 33.000 L = 1.432 cargas equivalentes), no registro histórico. Cuadrícula simétrica en móvil, tablet y escritorio. Sin cambios en los tableros.
+
+## 0.44 — síntesis de indicadores de Energía
+- Elimina los párrafos de cálculo debajo de las métricas y el asterisco asociado. Conserva el carácter aproximado de la potencia y la etiqueta Estimación en camiones cisterna. Las bases de cálculo permanecen documentadas en la versión 0.43. Sin otros cambios funcionales.
