@@ -175,3 +175,6 @@
 
 ## 0.44 — síntesis de indicadores de Energía
 - Elimina los párrafos de cálculo debajo de las métricas y el asterisco asociado. Conserva el carácter aproximado de la potencia y la etiqueta Estimación en camiones cisterna. Las bases de cálculo permanecen documentadas en la versión 0.43. Sin otros cambios funcionales.
+
+## 0.45 — simplificación de las ramas profesionales
+- Retira el bloque redundante de competencias específicas de las tres ramas. Conserva experiencia, aportes, indicadores, mockups y accesos a tableros. Sin modificaciones a los casos internos.
