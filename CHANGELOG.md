@@ -211,3 +211,6 @@
 
 ## 0.56 — simplificar encabezado de servicio técnico
 - Elimina la línea redundante «Aplicación de herramientas · Comercio técnico» de la rama Tecnología y telefonía. Conserva título, descripción, indicadores y demás contenido.
+
+## 0.57 — gestión de ventas en servicio técnico y comercio
+- Incorpora Gestión de ventas como primer apartado de Mi experiencia en Tecnología y telefonía, diferenciando el seguimiento comercial de inventarios, reparaciones y administración. Conserva los demás contenidos y el diseño.
