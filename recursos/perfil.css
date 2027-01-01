@@ -204,3 +204,36 @@
 .hybrid-profile .skill-grid p{font-size:12px}
 }
 @media(max-width:350px){.hybrid-profile .identity{font-size:13px}.hybrid-profile .branch-selector{grid-template-columns:56px minmax(0,1fr) 14px;gap:8px}.hybrid-profile .branch-thumbnail{height:60px}.hybrid-profile .branch-sector{font-size:16px}}
+
+/* 0.41 · navegación, enfoque, contacto y presentación de proyectos. */
+.hybrid-profile #ramas,.hybrid-profile .branch-panel,.hybrid-profile #competencias,.hybrid-profile #herramientas,.hybrid-profile #contacto{scroll-margin-top:16px}
+.branch-panel-top{display:flex;justify-content:flex-end;margin-bottom:-8px}
+.back-areas{display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:13px;text-decoration:none;color:var(--ocean);min-height:36px;padding:5px 8px;border-radius:6px}
+.back-areas:hover{text-decoration:underline;background:var(--sky)}
+.branch-return{display:flex;justify-content:center;border-top:1px solid var(--line);padding-top:7px}
+.demo-concepts{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.demo-concepts span{background:var(--sky);color:var(--ocean);font-size:12px;font-weight:650;padding:4px 9px;border-radius:5px}
+.approach-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.approach-steps li{display:flex;align-items:flex-start;gap:10px;position:relative;min-width:0}
+.approach-steps li:not(:last-child):after{content:"›";position:absolute;right:-10px;top:8px;color:var(--sky);opacity:.65;font-size:20px}
+.approach-icon{display:grid;place-items:center;width:36px;height:36px;flex:none;background:#ffffff12;border-radius:7px;color:var(--coral)}
+.approach-icon svg{width:23px;height:23px}
+.approach-steps b{font-size:14px;color:#fff}
+.approach-steps p{font-size:12px;color:var(--sky);margin:3px 0 0;line-height:1.35}
+.professional-contact{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:clamp(16px,2.3vw,26px);background:#fff;border:1px solid var(--line);border-radius:12px}
+.professional-contact .section-heading{font-size:22px;margin:0 0 5px}
+.professional-contact p{margin:0;color:var(--muted);font-size:13px}
+.contact-link{display:flex;align-items:center;gap:12px;min-height:58px;padding:10px 14px;text-decoration:none;border:1px solid var(--line);border-radius:9px;min-width:210px;background:var(--sky)}
+.contact-link:hover{border-color:var(--ocean)}
+.linkedin-mark{display:grid;place-items:center;width:34px;height:34px;background:var(--ocean);color:#fff;border-radius:5px;font-size:23px;font-weight:800;line-height:1}
+.contact-link b,.contact-link small{display:block}.contact-link b{font-size:15px}.contact-link small{font-size:12px;color:var(--muted)}
+.contact-arrow{margin-left:auto;font-size:19px}
+.hybrid-profile .branch-selector:focus-visible,.personal-home .project-link:focus-visible{outline:3px solid var(--ocean);outline-offset:3px}
+.hybrid-profile .contribution summary:focus-visible{outline-color:#e6f0fa}
+.personal-home .intro-panel{--intro-accent:#2f4e66}
+.personal-home .intro-panel .intro-inner{gap:clamp(12px,2vh,22px)}
+.personal-home .intro-panel .intro-purpose{font-size:15px;line-height:1.5}
+.personal-home .intro-panel .intro-benefits li{line-height:1.4}
+@media(max-width:950px){.approach-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.approach-steps li:after{display:none}}
+@media(max-width:480px){.approach-steps{gap:12px}.approach-steps li{gap:7px}.approach-icon{width:29px;height:29px}.approach-icon svg{width:19px;height:19px}.approach-steps b{font-size:12px}.approach-steps p{font-size:11px}.professional-contact{gap:12px}.contact-link{width:100%;min-width:0}.branch-panel-top{justify-content:flex-start}.demo-concepts span{font-size:11px;padding:4px 7px}.back-areas{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.hybrid-profile *{scroll-behavior:auto!important}}

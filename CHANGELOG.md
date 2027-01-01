@@ -163,3 +163,6 @@
 
 ## 0.40 — perfil compacto y lectura rápida
 - Reduce encabezado y textos redundantes; tarjetas muestran únicamente sector, rubro, miniatura y apertura. Cabecera móvil de una sola fila con regreso al portafolio; mantiene navegación completa en escritorio. Competencias transversales en dos columnas en móvil. Conserva contenido desplegable, herramientas BI, fotografías, mockups y enlaces; portada de entrada y tableros sin cambios funcionales.
+
+## 0.41 — navegación y presentación profesional
+- Selección de áreas con desplazamiento al contenido y foco accesible, respetando reducción de movimiento; regreso a selectores desde cada rama y contexto de retorno a los tableros. Sustituye competencias transversales por enfoque visual de cuatro pasos. Agrega LinkedIn público previamente provisto; no publica CV borrador ni correo no confirmado. Presentaciones y vistas previas con tres conceptos por caso, metadata social e imagen PNG. Ajustes responsive y decodificación asíncrona de imágenes; foto Wikimedia conserva respaldo local (descarga original no disponible). No modifica lógica de tableros ni dominio.

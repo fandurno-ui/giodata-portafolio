@@ -1,9 +1,13 @@
 (()=>{"use strict";
-const controls=[...document.querySelectorAll("[data-branch]")],panels=[...document.querySelectorAll("[data-panel]")],summary=document.getElementById("branch-summary"),content=document.getElementById("branch-content");
-const valid=new Set(controls.map(a=>a.dataset.branch));
-let active=null;
-function select(id,write=false){active=valid.has(id)?id:null;for(const a of controls)a.setAttribute("aria-expanded",String(a.dataset.branch===active));for(const p of panels)p.hidden=p.dataset.panel!==active;summary.hidden=!!active;content.classList.toggle("no-selection",!active);if(write){const u=new URL(location.href);if(active)u.searchParams.set("rama",active);else u.searchParams.delete("rama");if(u.hash.startsWith("#rama-"))u.hash="";if(u.href!==location.href)history.pushState(null,"",u.href)}}
-function fromLocation(){const u=new URL(location.href),hash=u.hash.startsWith("#rama-")?u.hash.slice(6):null;select(u.searchParams.get("rama")||hash)}
-for(const a of controls){a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.button!==0)return;e.preventDefault();select(active===a.dataset.branch?null:a.dataset.branch,true)});a.addEventListener("keydown",e=>{if(e.key===" "){e.preventDefault();select(active===a.dataset.branch?null:a.dataset.branch,true)}})}
+const controls=[...document.querySelectorAll("[data-branch]")],panels=[...document.querySelectorAll("[data-panel]")],summary=document.getElementById("branch-summary"),content=document.getElementById("branch-content"),areas=document.getElementById("ramas");
+const valid=new Set(controls.map(a=>a.dataset.branch));let active=null;
+const reduced=()=>window.matchMedia?.("(prefers-reduced-motion: reduce)").matches||false;
+function move(target,focus){if(!target)return;window.requestAnimationFrame(()=>{focus?.focus({preventScroll:true});target.scrollIntoView({behavior:reduced()?"auto":"smooth",block:"start"})})}
+function select(id,write=false,scroll=false){active=valid.has(id)?id:null;for(const a of controls)a.setAttribute("aria-expanded",String(a.dataset.branch===active));for(const p of panels)p.hidden=p.dataset.panel!==active;summary.hidden=!!active;content.classList.toggle("no-selection",!active);if(write){const u=new URL(location.href);if(active)u.searchParams.set("rama",active);else u.searchParams.delete("rama");if(u.hash)u.hash="";if(u.href!==location.href)history.pushState(null,"",u.href)}if(scroll&&active){const panel=panels.find(p=>p.dataset.panel===active);move(panel,document.getElementById("title-"+active))}}
+function fromLocation(){const u=new URL(location.href),hash=u.hash.startsWith("#rama-")?u.hash.slice(6):null;select(hash||u.searchParams.get("rama"))}
+function toggle(a){select(active===a.dataset.branch?null:a.dataset.branch,true,true)}
+for(const a of controls){a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||(e.button!=null&&e.button!==0))return;e.preventDefault();toggle(a)});a.addEventListener("keydown",e=>{if(e.key===" "){e.preventDefault();toggle(a)}})}
+for(const a of document.querySelectorAll("[data-back-areas]"))a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||(e.button!=null&&e.button!==0))return;e.preventDefault();move(areas,controls.find(c=>c.dataset.branch===active)||controls[0])});
+for(const a of document.querySelectorAll('a[href^="proyectos/"]'))a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||(e.button!=null&&e.button!==0))return;try{const k="portfolio-nav-v21";let stack=JSON.parse(sessionStorage.getItem(k)||"[]");if(!Array.isArray(stack))stack=[];if(stack[stack.length-1]!==location.href)stack.push(location.href);sessionStorage.setItem(k,JSON.stringify(stack.slice(-50)))}catch(err){}});
 window.addEventListener("popstate",fromLocation);window.addEventListener("hashchange",fromLocation);fromLocation();
 })();
