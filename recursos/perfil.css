@@ -305,3 +305,7 @@
 /* 0.49 · Flechas naranja coral con contraste en ambos estados. */
 .hybrid-profile .branch-cta svg{color:#C44E38;stroke-width:2.5}
 .hybrid-profile .branch-selector[aria-expanded=true] .branch-cta svg{color:#FFAA96}
+
+/* 0.50 · Llamado a la acción con círculo coral sólido. */
+.hybrid-profile .branch-cta,.hybrid-profile .branch-selector[aria-expanded=true] .branch-cta{background:var(--coral);color:#162E40}
+.hybrid-profile .branch-cta svg,.hybrid-profile .branch-selector[aria-expanded=true] .branch-cta svg{color:#162E40;stroke-width:2.5}

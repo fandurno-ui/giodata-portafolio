@@ -190,3 +190,6 @@
 
 ## 0.49 — flechas de las áreas profesionales
 - Flechas de apertura en naranja coral #C44E38 y de cierre en coral claro #FFAA96, ajustadas al contraste de cada estado. Se conservan los fondos, dimensiones, fotos, textos y comportamiento de las tarjetas.
+
+## 0.50 — círculo coral en las flechas
+- Aplica fondo coral sólido #F26B5B y flecha azul oscuro #162E40 en los tres selectores, abiertos y cerrados. Conserva tamaños, contenido y comportamiento.
