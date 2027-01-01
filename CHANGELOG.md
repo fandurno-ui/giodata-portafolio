@@ -181,3 +181,6 @@
 
 ## 0.46 — enfoque de gestión compacto
 - Retira alturas mínimas artificiales y alinea iconos, títulos y descripciones por filas compartidas (subgrid con fallback). Dos columnas en móvil/tablet, cuatro en escritorio; menor separación y padding. Prueba visual del bloque aislado en Chromium a 320, 360, 393, 480, 768, 950, 1024 y 1280 px. Textos, colores, navegación y tableros intactos.
+
+## 0.47 — jerarquía de azules del perfil
+- Suaviza el fondo de Qué puedo aportar en las tres ramas a #42647A. Conserva Mi enfoque de gestión en azul océano #2F4E66, acentos coral y textos blancos. Sin otros cambios visuales o funcionales.

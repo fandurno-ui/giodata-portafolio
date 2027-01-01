@@ -284,3 +284,6 @@
 @supports (grid-template-rows:subgrid){.hybrid-profile .approach-steps li{grid-row:span 3;grid-template-rows:subgrid;row-gap:6px}}
 @media(max-width:950px){.hybrid-profile .approach-steps{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}.hybrid-profile .approach-steps li:nth-child(-n+2) p{margin-bottom:9px}}
 @media(max-width:480px){.hybrid-profile .approach .section-heading{font-size:20px;margin-bottom:12px}.hybrid-profile .approach-steps b{font-size:13px}.hybrid-profile .approach-steps p{font-size:12px}.hybrid-profile .approach-steps{column-gap:12px}}
+
+/* 0.47 · Jerarquía cromática: aportes en azul intermedio; enfoque en océano. */
+.hybrid-profile .branch-card.contribution{background:#42647A;border-color:#42647A}
