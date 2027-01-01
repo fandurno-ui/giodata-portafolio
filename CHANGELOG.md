@@ -244,3 +244,6 @@
 
 ## 0.67 — gráficos de disponibilidad A04
 - Escala mensual 90–100% por defecto, ampliable hacia abajo si los datos lo requieren; objetivo 98% (configurable), mínimo y máximo y valores exactos en los puntos. El gráfico por operación usa 0–100%, orden de menor a mayor y colores del estado de disponibilidad (no de generación). No altera la simulación ni el seguimiento de equipos; una serie estable se conserva estable.
+
+## 0.68 — A04 dedicado al mantenimiento
+- Renombra A04 a Gestión de mantenimiento. Retira el estado de disponibilidad, KPIs de potencia y disponibilidad, gráficos de disponibilidad y distribución duplicada de horas. Conserva filtros, escenarios, fecha, resumen interactivo de vencimientos, selector de central/flota, listado íntegro de equipos y acceso a recurrencias. No modifica la disponibilidad del COA ni la lógica de simulación. El módulo sigue siendo descriptivo, no emite órdenes de trabajo.
