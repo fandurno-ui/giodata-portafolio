@@ -187,3 +187,6 @@
 
 ## 0.48 — llamado a la acción en las áreas profesionales
 - Cada selector incorpora «Ver experiencia y aportes» con acento coral y flecha destacada. Al expandirse indica «Ocultar información». Toda la tarjeta conserva su interacción y navegación existente; no se agrega un botón separado ni se modifica ningún panel de contenido.
+
+## 0.49 — flechas de las áreas profesionales
+- Flechas de apertura en naranja coral #C44E38 y de cierre en coral claro #FFAA96, ajustadas al contraste de cada estado. Se conservan los fondos, dimensiones, fotos, textos y comportamiento de las tarjetas.
