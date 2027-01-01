@@ -196,3 +196,6 @@
 
 ## 0.51 — ajuste del azul de aportes
 - Oscurece ligeramente Qué puedo aportar de #42647A a #395970, manteniendo Mi enfoque de gestión en #2F4E66. Aplica a las tres ramas; sin otros cambios.
+
+## 0.52 — precisión de experiencia comercial
+- Aclara que en canales digitales la función era evaluar publicaciones e imágenes y proponer mejoras al equipo responsable, no realizar fotografías. Sin cambios en diseño ni tableros.
