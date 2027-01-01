@@ -223,3 +223,6 @@
 
 ## 0.60 — alcance Argentina y Latinoamérica por separado
 - Centro de Control 24/7 junto al encabezado; Argentina con cuatro indicadores y Latinoamérica con tres (8 países, ≈2.000 MW y ≈130 centrales fijas). Potencia y centrales LATAM son aproximaciones aportadas/derivadas del supuesto de 250 MW por país y 15 MW por central, no un inventario histórico verificado. Camiones solo Argentina. Conserva contenido y lógica de los tableros.
+
+## 0.61 — potencia LATAM
+- Actualiza la potencia aproximada de Latinoamérica a 3.000 MW por indicación del usuario y recalcula las centrales fijas a ≈200 (3.000 / 15 MW por central). Mantiene 8 países; el nuevo promedio implícito es 375 MW por país. Valores orientativos no verificados como inventario histórico. Sin cambios en otros indicadores ni tableros.
