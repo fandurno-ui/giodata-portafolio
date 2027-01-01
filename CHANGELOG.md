@@ -166,3 +166,6 @@
 
 ## 0.41 — navegación y presentación profesional
 - Selección de áreas con desplazamiento al contenido y foco accesible, respetando reducción de movimiento; regreso a selectores desde cada rama y contexto de retorno a los tableros. Sustituye competencias transversales por enfoque visual de cuatro pasos. Agrega LinkedIn público previamente provisto; no publica CV borrador ni correo no confirmado. Presentaciones y vistas previas con tres conceptos por caso, metadata social e imagen PNG. Ajustes responsive y decodificación asíncrona de imágenes; foto Wikimedia conserva respaldo local (descarga original no disponible). No modifica lógica de tableros ni dominio.
+
+## 0.42 — alineación de Mi enfoque de gestión
+- Cuadrícula uniforme de cuatro pasos. En móvil se ubican los íconos arriba de los títulos, con alturas de texto homogéneas, dos columnas y filas iguales; se conserva la lectura horizontal en pantallas grandes. Sin cambios en los textos, proyectos ni herramientas.
