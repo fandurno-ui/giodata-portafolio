@@ -320,3 +320,27 @@
 #rama-energia .latam-values .latam-mw{font-size:clamp(18px,2vw,27px);font-weight:750;line-height:1.12;white-space:normal}
 #rama-energia .latam-values b+span{margin-top:3px}
 @media(max-width:560px){#rama-energia .latam-values .latam-mw{font-size:22px}}
+
+/* 0.60 · Alcances nacional e internacional separados; Centro de Control junto al título. */
+#rama-energia .energy-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;align-items:center}
+#rama-energia .energy-heading{min-width:0}
+#rama-energia .energy-heading h2{margin:0}
+#rama-energia .energy-intro .lead{grid-column:1/-1;margin:0}
+#rama-energia .control-highlight{display:grid;justify-items:center;align-content:center;text-align:center;gap:3px;background:var(--ocean);color:#fff;border-radius:9px;padding:10px 12px;min-width:105px}
+#rama-energia .control-highlight .compact-icon{color:var(--coral);width:21px;height:21px}
+#rama-energia .control-highlight b{font-size:30px;line-height:1.05;letter-spacing:-.03em}
+#rama-energia .control-highlight span{font-size:12px;font-weight:750;line-height:1.2}
+#rama-energia .control-highlight small{font-size:10px;color:var(--sky);line-height:1.25}
+#rama-energia .energy-regions{display:grid;gap:14px;border-block:1px solid var(--line);padding:14px 0}
+#rama-energia .energy-region{min-width:0}
+#rama-energia .energy-region+ .energy-region{border-top:1px solid var(--line);padding-top:14px}
+#rama-energia .energy-region h3{font-size:19px;line-height:1.2;margin:0 0 12px;border-left:4px solid var(--coral);padding-left:9px}
+#rama-energia .energy-region .compact-metrics{border:0;padding:0;gap:12px 0}
+#rama-energia .argentina-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+#rama-energia .latam-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+#rama-energia .energy-region .compact-metrics article{border:0;border-right:1px solid var(--line);padding:3px 10px;min-width:0}
+#rama-energia .energy-region .compact-metrics article:last-child{border-right:0}
+#rama-energia .latam-metrics b{font-size:clamp(22px,2.5vw,33px);white-space:normal}
+#rama-energia .latam-metrics b .mw-unit{font-size:.62em;font-weight:750;color:inherit;white-space:nowrap}
+@media(max-width:760px){#rama-energia .argentina-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}#rama-energia .argentina-metrics article:nth-child(2n){border-right:0}#rama-energia .energy-intro{gap:10px}#rama-energia .control-highlight{padding:9px 7px;min-width:92px}}
+@media(max-width:560px){#rama-energia .energy-heading h2{font-size:22px}#rama-energia .energy-heading .eyebrow{font-size:10px}#rama-energia .control-highlight b{font-size:25px}#rama-energia .control-highlight span{font-size:10px}#rama-energia .control-highlight small{font-size:9px}#rama-energia .latam-metrics article{padding:3px 6px}#rama-energia .latam-metrics b{font-size:clamp(18px,5.3vw,25px)}#rama-energia .latam-metrics span{font-size:11px}#rama-energia .energy-region h3{font-size:17px}}

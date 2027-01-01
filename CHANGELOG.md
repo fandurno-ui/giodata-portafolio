@@ -220,3 +220,6 @@
 
 ## 0.59 — simplificar indicador de Latinoamérica
 - Ordena el bloque como Países de Latinoamérica / 8 / Potencia / 2.000 MW. Conserva el alcance aproximado documentado en 0.58, sin repetir la aclaración dentro de la tarjeta. No modifica otros indicadores ni tableros.
+
+## 0.60 — alcance Argentina y Latinoamérica por separado
+- Centro de Control 24/7 junto al encabezado; Argentina con cuatro indicadores y Latinoamérica con tres (8 países, ≈2.000 MW y ≈130 centrales fijas). Potencia y centrales LATAM son aproximaciones aportadas/derivadas del supuesto de 250 MW por país y 15 MW por central, no un inventario histórico verificado. Camiones solo Argentina. Conserva contenido y lógica de los tableros.
