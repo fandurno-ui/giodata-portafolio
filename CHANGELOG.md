@@ -202,3 +202,6 @@
 
 ## 0.53 — recorrido de las áreas profesionales
 - Elimina el acceso Cambiar área al inicio de los tres paneles para no interrumpir la lectura. Conserva Volver a las áreas al final de cada rama, los selectores superiores y el contenido completo.
+
+## 0.54 — encabezado de experiencia comercial
+- Ajusta el encabezado de Autopartes a «Experiencia en apoyo comercial · Autopartes». Sin otros cambios de contenido o diseño.
