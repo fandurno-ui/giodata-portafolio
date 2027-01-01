@@ -205,3 +205,6 @@
 
 ## 0.54 — encabezado de experiencia comercial
 - Ajusta el encabezado de Autopartes a «Experiencia en apoyo comercial · Autopartes». Sin otros cambios de contenido o diseño.
+
+## 0.55 — título de comercio y servicios
+- Ajusta el título a «Control de gestión comercial y de servicio técnico». Sin otros cambios de contenido ni diseño.
