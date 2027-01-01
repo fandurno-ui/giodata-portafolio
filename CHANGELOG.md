@@ -208,3 +208,6 @@
 
 ## 0.55 — título de comercio y servicios
 - Ajusta el título a «Control de gestión comercial y de servicio técnico». Sin otros cambios de contenido ni diseño.
+
+## 0.56 — simplificar encabezado de servicio técnico
+- Elimina la línea redundante «Aplicación de herramientas · Comercio técnico» de la rama Tecnología y telefonía. Conserva título, descripción, indicadores y demás contenido.
