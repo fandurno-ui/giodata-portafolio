@@ -226,3 +226,6 @@
 
 ## 0.61 — potencia LATAM
 - Actualiza la potencia aproximada de Latinoamérica a 3.000 MW por indicación del usuario y recalcula las centrales fijas a ≈200 (3.000 / 15 MW por central). Mantiene 8 países; el nuevo promedio implícito es 375 MW por país. Valores orientativos no verificados como inventario histórico. Sin cambios en otros indicadores ni tableros.
+
+## 0.62 — Argentina en una fila y combustible debajo
+- Potencia, centrales fijas y generadores móviles en tres columnas, igual que Latinoamérica. Combustible en franja inferior de ancho completo con icono, valor y descripción. Conserva los valores y la distinción de la estimación de abastecimiento; sin otros cambios.
